@@ -16,7 +16,8 @@ export function Layout() {
   const isExhibitionsIndex = pathname === '/exhibitions'
   const isExhibitionDetail = /^\/exhibitions\/[^/]+$/.test(pathname)
   const isCityDetail = /^\/cities\/[^/]+$/.test(pathname)
-  const isInstitutionDetail = /^\/spaces\/[^/]+$/.test(pathname)
+  const isCattelanArticle = pathname === '/spaces/neue-nationalgalerie'
+  const isInstitutionDetail = /^\/spaces\/[^/]+$/.test(pathname) && !isCattelanArticle
   const isJournalIndex = pathname === '/journal'
 
   return (
@@ -29,6 +30,7 @@ export function Layout() {
         isExhibitionDetail && 'site-shell--exhibition-detail',
         isCityDetail && 'site-shell--city-detail',
         isInstitutionDetail && 'site-shell--institution-detail',
+        isCattelanArticle && 'site-shell--cattelan-article',
         isJournalIndex && 'site-shell--journal-index',
       ]
         .filter(Boolean)

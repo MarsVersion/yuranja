@@ -25,6 +25,8 @@
  * @property {InlinePart[]} [captionParts]
  * @property {string} [credit]
  * @property {boolean} [eager]
+ * @property {number} [width]
+ * @property {number} [height]
  * @property {boolean} [fullWidth]
  * @property {boolean} [compact]
  * @property {number} [cropLeft]
@@ -87,8 +89,10 @@ export function blockToHtml(block) {
     }
     case 'figure': {
       const loading = block.eager ? 'eager' : 'lazy'
+      const dims =
+        block.width && block.height ? ` width="${block.width}" height="${block.height}"` : ''
       const img = block.src
-        ? `<img src="${escapeAttr(block.src)}" alt="${escapeAttr(block.alt ?? '')}" loading="${loading}" />`
+        ? `<img src="${escapeAttr(block.src)}" alt="${escapeAttr(block.alt ?? '')}"${dims} loading="${loading}" />`
         : ''
       const captionInner = block.captionParts?.length
         ? partsToHtml(block.captionParts)

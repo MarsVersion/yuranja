@@ -49,6 +49,10 @@ import {
   TakingTimeToListenArticle,
 } from './pages/TakingTimeToListenArticle'
 import { JOURNAL_PATH, JournalPage } from './pages/JournalPage'
+import {
+  SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH,
+  SpiritWorldThegalleryArticle,
+} from './pages/SpiritWorldThegalleryArticle'
 
 const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, '')
 
@@ -68,6 +72,10 @@ export default function App() {
           <Route path="about/editorial-board" element={<EditorialBoardPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path={JOURNAL_PATH.slice(1)} element={<JournalPage />} />
+          <Route
+            path={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH.slice(1)}
+            element={<SpiritWorldThegalleryArticle />}
+          />
           <Route
             path={TAKING_TIME_TO_LISTEN_ARTICLE_PATH.slice(1)}
             element={<TakingTimeToListenArticle />}

@@ -17,7 +17,12 @@ const pageImages = {
 function journalImage(doc) {
   const src = doc.figure?.src || doc.socialImage || pageImages[doc.path]
   if (!src) return null
-  return { src, alt: doc.figure?.alt ?? doc.title }
+  return {
+    src,
+    alt: doc.figure?.alt ?? doc.title,
+    width: doc.figure?.width,
+    height: doc.figure?.height,
+  }
 }
 
 export function JournalPage() {
@@ -45,6 +50,8 @@ export function JournalPage() {
                     <img
                       src={image.src}
                       alt={image.alt}
+                      width={image.width}
+                      height={image.height}
                       className="h-auto w-full object-contain"
                       loading="lazy"
                       decoding="async"

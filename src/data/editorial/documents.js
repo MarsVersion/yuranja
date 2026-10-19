@@ -8,6 +8,7 @@ import { getExhibitionBySlug } from '../exhibitions.js'
 import { articleToSummaryHtml, blockToHtml, escapeHtml } from './blocks.js'
 import { hello90Document } from './hello90.js'
 import { measureOfAnErrorDocument } from './measureOfAnError.js'
+import { spiritWorldThegalleryDocument } from './spiritWorldThegallery.js'
 import { takingTimeToListenDocument } from './takingTimeToListen.js'
 import { whoseHomeIsItDocument } from './whoseHomeIsIt.js'
 
@@ -240,6 +241,7 @@ const editorialBoardIntroBlocks = [
 ]
 
 export const editorialDocuments = [
+  spiritWorldThegalleryDocument,
   takingTimeToListenDocument,
   measureOfAnErrorDocument,
   hello90Document,
@@ -290,8 +292,9 @@ export const editorialDocuments = [
       dates: preisDerNationalgalerie.dates,
     },
     figure: {
-      alt: 'Maurizio Cattelan at Neue Nationalgalerie, Berlin',
-      caption: 'Maurizio Cattelan, Neue Nationalgalerie, Berlin, © Peter Rigaud, 2025',
+      alt: 'Maurizio Cattelan sitting on the roof of the Neue Nationalgalerie, Berlin',
+      caption: 'Maurizio Cattelan, Neue Nationalgalerie, Berlin, © Peter Rigaud, 2025.',
+      credit: 'Image provided by Neue Nationalgalerie.',
     },
     backLink: { to: '/', label: '← Back to home' },
     blocks: cattelanBlocks,
@@ -462,6 +465,7 @@ export function getEditorialDocuments() {
 
 /** Articles listed on /journal, in display order. */
 export const JOURNAL_ARTICLE_PATHS = [
+  '/journal/spirit-world-thegallery-asia-now-paris',
   '/journal/hello-90',
   '/journal/whose-home-is-it',
   '/journal/soyoung-yoon-independent-study-program',

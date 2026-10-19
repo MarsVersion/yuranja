@@ -6,9 +6,11 @@ import { THOMAS_ELLER_PAGE_PATH } from './ThomasEllerPage'
 import { SOYOUNG_YOON_ARTICLE_PATH } from './SoyoungYoonArticle'
 import { HELLO_90_ARTICLE_PATH } from './Hello90Article'
 import { THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH } from './TheMeasureOfAnErrorArticle'
+import { SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH } from './SpiritWorldThegalleryArticle'
 import { TAKING_TIME_TO_LISTEN_ARTICLE_PATH } from './TakingTimeToListenArticle'
 import { WHOSE_HOME_IS_IT_ARTICLE_PATH } from './WhoseHomeIsItArticle'
 import { aesfYuranja, cattelanExhibition } from '../assets/images.js'
+import { SPIRIT_WORLD_BOOTH_IMAGE } from '../data/editorial/spiritWorldThegallery.js'
 import soyoungYoonImg from '../assets/Soyoung Yoon.png'
 import '../styles/home-editorial.css'
 
@@ -94,6 +96,28 @@ export function HomePage() {
       {/* Section 2 — Featured */}
       <section id="featured" className="home-mag__section">
         <div className="home-mag__wrap">
+          <Link to={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH} className="home-mag__journal-entry">
+            <p className="home-mag__label">Journal</p>
+            <div className="home-mag__journal-entry-image">
+              <img
+                src={SPIRIT_WORLD_BOOTH_IMAGE}
+                alt="THEgallery booth with a large blue-and-red painting, two tall gas-mask sculptures on poles, a dark crate topped with small white figures, and works on the white walls"
+                width={1928}
+                height={1350}
+                decoding="async"
+              />
+            </div>
+            <h2 className="home-mag__journal-entry-title">
+              SPIRIT WORLD: THEgallery at Asia NOW Paris
+            </h2>
+            <p className="home-mag__journal-entry-sub">October 19–24, 2026 · Monnaie de Paris</p>
+            <p className="home-mag__journal-entry-intro">
+              Four Buddha figures on a wartime ammunition box. Gas masks incorporated into
+              sculptures resembling hobby horses.
+            </p>
+            <span className="home-mag__link home-mag__read">Read →</span>
+          </Link>
+
           <Link to={TAKING_TIME_TO_LISTEN_ARTICLE_PATH} className="home-mag__journal-entry">
             <p className="home-mag__label">Exhibitions</p>
             <div className="home-mag__journal-entry-image home-mag__journal-entry-image--compact">

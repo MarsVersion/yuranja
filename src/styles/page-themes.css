@@ -353,6 +353,27 @@
   font-weight: 700;
 }
 
+/* —— Cattelan article: white page, dark-grey title —— */
+
+.site-shell--cattelan-article {
+  --color-ink: #333333;
+  --color-canvas: #ffffff;
+  --page-bg: #ffffff;
+  --page-text: #111111;
+  --page-body: #222222;
+  --page-label: #333333;
+  --page-header-bg: rgb(255 255 255 / 0.95);
+  --page-footer-bg: #ffffff;
+
+  background: #ffffff;
+  color: #111111;
+}
+
+.site-shell--cattelan-article article > .editorial-label,
+.site-shell--cattelan-article article > h1 {
+  color: #333333;
+}
+
 /* —— Journal index —— */
 
 .site-shell--journal-index {

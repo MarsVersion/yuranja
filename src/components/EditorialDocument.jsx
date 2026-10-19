@@ -37,6 +37,8 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
           <img
             src={heroSrc}
             alt={doc.figure.alt ?? doc.title}
+            width={doc.figure.width}
+            height={doc.figure.height}
             className="h-auto w-full object-contain"
             loading={doc.figure.eager === false ? 'lazy' : 'eager'}
           />
@@ -267,6 +269,8 @@ function BlockKey({ block, compactImages = false }) {
             <img
               src={block.src}
               alt={block.alt ?? ''}
+              width={block.width}
+              height={block.height}
               className="h-auto w-full object-contain"
               loading={block.eager ? 'eager' : 'lazy'}
             />

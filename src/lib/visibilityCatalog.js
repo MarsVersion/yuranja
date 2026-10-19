@@ -193,6 +193,10 @@ export function getVisibilityPages() {
         <p>Selective guide to exhibitions, cities, art spaces, people, and editorial stories.</p>
         <ul>
           <li>
+            <a href="/journal/spirit-world-thegallery-asia-now-paris">SPIRIT WORLD: THEgallery at Asia NOW Paris</a>
+            — October 19–24, 2026 · Monnaie de Paris
+          </li>
+          <li>
             <a href="/journal/taking-time-to-listen">Taking Time to Listen</a>
             — Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin
           </li>
