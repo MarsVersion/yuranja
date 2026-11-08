@@ -53,6 +53,10 @@ import {
   SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH,
   SpiritWorldThegalleryArticle,
 } from './pages/SpiritWorldThegalleryArticle'
+import {
+  WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH,
+  WhenSundayMuseumLeavesTheScreenArticle,
+} from './pages/WhenSundayMuseumLeavesTheScreenArticle'
 
 const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, '')
 
@@ -75,6 +79,10 @@ export default function App() {
           <Route
             path={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH.slice(1)}
             element={<SpiritWorldThegalleryArticle />}
+          />
+          <Route
+            path={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH.slice(1)}
+            element={<WhenSundayMuseumLeavesTheScreenArticle />}
           />
           <Route
             path={TAKING_TIME_TO_LISTEN_ARTICLE_PATH.slice(1)}

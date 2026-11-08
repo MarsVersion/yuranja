@@ -193,6 +193,10 @@ export function getVisibilityPages() {
         <p>Selective guide to exhibitions, cities, art spaces, people, and editorial stories.</p>
         <ul>
           <li>
+            <a href="/journal/when-sunday-museum-leaves-the-screen">When Sunday Museum Leaves the Screen</a>
+            — NHK Sunday Museum 50th Anniversary Exhibition, Nakanoshima Museum of Art, Osaka
+          </li>
+          <li>
             <a href="/journal/spirit-world-thegallery-asia-now-paris">SPIRIT WORLD: THEgallery at Asia NOW Paris</a>
             — October 19–24, 2026 · Monnaie de Paris
           </li>

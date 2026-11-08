@@ -5,6 +5,32 @@
 
 /** @type {Record<string, HotInstitution[]>} */
 export const cityHotInstitutions = {
+  osaka: [
+    {
+      name: 'Nakanoshima Museum of Art, Osaka (NAKKA)',
+      category: 'Museum',
+      website: 'https://nakka-art.jp/en/',
+      address: '4-3-1 Nakanoshima, Kita-ku, Osaka 530-0005',
+      description:
+        'Opened in 2022, this striking dark grey cube houses around 6,000 works of modern and contemporary art and design, including works from the Gutai art movement.',
+    },
+    {
+      name: 'The National Museum of Art, Osaka',
+      category: 'Museum',
+      website: 'https://www.nmao.go.jp/en/',
+      address: '4-2-55 Nakanoshima, Kita-ku, Osaka 530-0005',
+      description:
+        'Designed by architect César Pelli, this underground museum holds around 8,000 works from Japan and abroad, most created from 1945 onward.',
+    },
+    {
+      name: 'Koji Kinutani Tenku Art Museum',
+      category: 'Museum',
+      website: 'https://www.kinutani-tenku.jp/',
+      address: 'Umeda Sky Building Tower West 27F, 1-1-30 Oyodonaka, Kita-ku, Osaka 531-0076',
+      description:
+        'On the 27th floor of the Umeda Sky Building, the museum presents Koji Kinutani’s colourful paintings and frescoes alongside immersive 3D video installations and panoramic city views.',
+    },
+  ],
   seoul: [
     {
       name: 'MMCA Seoul — National Museum of Modern and Contemporary Art',

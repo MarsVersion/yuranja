@@ -11,3 +11,4 @@ export { default as museoSoumayaMexicoCity } from './museo-soumaya-mexico-city.j
 export { default as TaipeiImg } from './Taipei Fine Arts Museum.jpg'
 export { default as seoulZeedoo } from './zeedoo-seoul-4580205_1280.jpg'
 export { default as stockholmMemorycatcher } from './memorycatcher-statue-6717547_1280.jpg'
+export { default as osakaEbisubashi } from './osaka-ebisubashi-1280.jpg'

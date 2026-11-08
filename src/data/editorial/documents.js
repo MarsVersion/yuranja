@@ -10,6 +10,7 @@ import { hello90Document } from './hello90.js'
 import { measureOfAnErrorDocument } from './measureOfAnError.js'
 import { spiritWorldThegalleryDocument } from './spiritWorldThegallery.js'
 import { takingTimeToListenDocument } from './takingTimeToListen.js'
+import { whenSundayMuseumLeavesTheScreenDocument } from './whenSundayMuseumLeavesTheScreen.js'
 import { whoseHomeIsItDocument } from './whoseHomeIsIt.js'
 
 const preisDerNationalgalerie = getExhibitionBySlug('preis-der-nationalgalerie-2026')
@@ -241,6 +242,7 @@ const editorialBoardIntroBlocks = [
 ]
 
 export const editorialDocuments = [
+  whenSundayMuseumLeavesTheScreenDocument,
   spiritWorldThegalleryDocument,
   takingTimeToListenDocument,
   measureOfAnErrorDocument,
@@ -474,6 +476,7 @@ export const JOURNAL_ARTICLE_PATHS = [
 
 /** Articles listed on /exhibitions, in display order. Each needs `exhibition` metadata. */
 export const EXHIBITION_ARTICLE_PATHS = [
+  '/journal/when-sunday-museum-leaves-the-screen',
   '/journal/taking-time-to-listen',
   '/journal/the-measure-of-an-error',
   '/spaces/neue-nationalgalerie',

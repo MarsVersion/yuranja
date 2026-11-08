@@ -8,9 +8,11 @@ import { HELLO_90_ARTICLE_PATH } from './Hello90Article'
 import { THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH } from './TheMeasureOfAnErrorArticle'
 import { SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH } from './SpiritWorldThegalleryArticle'
 import { TAKING_TIME_TO_LISTEN_ARTICLE_PATH } from './TakingTimeToListenArticle'
+import { WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH } from './WhenSundayMuseumLeavesTheScreenArticle'
 import { WHOSE_HOME_IS_IT_ARTICLE_PATH } from './WhoseHomeIsItArticle'
 import { aesfYuranja, cattelanExhibition } from '../assets/images.js'
 import { SPIRIT_WORLD_BOOTH_IMAGE } from '../data/editorial/spiritWorldThegallery.js'
+import { ISHIDA_FLY_IMAGE } from '../data/editorial/whenSundayMuseumLeavesTheScreen.js'
 import soyoungYoonImg from '../assets/Soyoung Yoon.png'
 import '../styles/home-editorial.css'
 
@@ -96,6 +98,31 @@ export function HomePage() {
       {/* Section 2 — Featured */}
       <section id="featured" className="home-mag__section">
         <div className="home-mag__wrap">
+          <Link
+            to={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH}
+            className="home-mag__journal-entry"
+          >
+            <p className="home-mag__label">Exhibitions</p>
+            <div className="home-mag__journal-entry-image">
+              <img
+                src={ISHIDA_FLY_IMAGE}
+                alt="Tetsuya Ishida, A Man Who Has Lost the Ability to Fly: a man in a brown suit fused into a propeller plane, arms outstretched, held up by metal supports against a grey sky"
+                width={2506}
+                height={1774}
+                decoding="async"
+              />
+            </div>
+            <h2 className="home-mag__journal-entry-title">When Sunday Museum Leaves the Screen</h2>
+            <p className="home-mag__journal-entry-sub">
+              Nakanoshima Museum of Art, Osaka · 10 October–20 December 2026
+            </p>
+            <p className="home-mag__journal-entry-intro">
+              At first, the plane looks as if it’s banking across a grey sky. Then you notice the
+              metal supports beneath it.
+            </p>
+            <span className="home-mag__link home-mag__read">Read →</span>
+          </Link>
+
           <Link to={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH} className="home-mag__journal-entry">
             <p className="home-mag__label">Journal</p>
             <div className="home-mag__journal-entry-image">
@@ -138,49 +165,51 @@ export function HomePage() {
             <span className="home-mag__link home-mag__read">Read →</span>
           </Link>
 
-          <Link to={THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH} className="home-mag__journal-entry">
-            <p className="home-mag__label">Exhibitions</p>
-            <div className="home-mag__journal-entry-image home-mag__journal-entry-image--pollux">
-              <img
-                src={MEASURE_OF_AN_ERROR_LANDING_IMAGE}
-                alt="Seo Young Chang, Pollux’s Mirror, at Buk-Seoul Museum of Art"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h2 className="home-mag__journal-entry-title">The Measure of an Error</h2>
-            <p className="home-mag__journal-entry-sub">
-              Inhwan Oh vs. Seo Young Chang: Human Error
-            </p>
-            <p className="home-mag__journal-entry-intro">
-              If human beings are already prone to error, what else could “human error” mean?
-            </p>
-            <span className="home-mag__link home-mag__read">Read →</span>
-          </Link>
+          <div className="home-mag__journal-pair">
+            <Link to={THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH} className="home-mag__journal-entry">
+              <p className="home-mag__label">Exhibitions</p>
+              <div className="home-mag__journal-entry-image home-mag__journal-entry-image--pollux">
+                <img
+                  src={MEASURE_OF_AN_ERROR_LANDING_IMAGE}
+                  alt="Seo Young Chang, Pollux’s Mirror, at Buk-Seoul Museum of Art"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h2 className="home-mag__journal-entry-title">The Measure of an Error</h2>
+              <p className="home-mag__journal-entry-sub">
+                Inhwan Oh vs. Seo Young Chang: Human Error
+              </p>
+              <p className="home-mag__journal-entry-intro">
+                If human beings are already prone to error, what else could “human error” mean?
+              </p>
+              <span className="home-mag__link home-mag__read">Read →</span>
+            </Link>
 
-          <Link to={HELLO_90_ARTICLE_PATH} className="home-mag__journal-entry">
-            <p className="home-mag__label">Journal</p>
-            <div className="home-mag__journal-entry-image">
-              <img
-                src={HELLO_90_LANDING_IMAGE}
-                alt="Hojun Song, Hello 90, 2014"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <h2 className="home-mag__journal-entry-title">
-              Hojun Song, <em>Hello 90</em>
-            </h2>
-            <p className="home-mag__journal-entry-sub">
-              Interactive video installation, 2014
-            </p>
-            <p className="home-mag__journal-entry-intro">
-              A ninety-degree bow can signal respect, discipline, obedience—or something more
-              unsettling. Hojun Song’s <em>Hello 90</em> takes a familiar collective gesture apart,
-              one body at a time.
-            </p>
-            <span className="home-mag__link home-mag__read">Read →</span>
-          </Link>
+            <Link to={HELLO_90_ARTICLE_PATH} className="home-mag__journal-entry">
+              <p className="home-mag__label">Journal</p>
+              <div className="home-mag__journal-entry-image">
+                <img
+                  src={HELLO_90_LANDING_IMAGE}
+                  alt="Hojun Song, Hello 90, 2014"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h2 className="home-mag__journal-entry-title">
+                Hojun Song, <em>Hello 90</em>
+              </h2>
+              <p className="home-mag__journal-entry-sub">
+                Interactive video installation, 2014
+              </p>
+              <p className="home-mag__journal-entry-intro">
+                A ninety-degree bow can signal respect, discipline, obedience—or something more
+                unsettling. Hojun Song’s <em>Hello 90</em> takes a familiar collective gesture apart,
+                one body at a time.
+              </p>
+              <span className="home-mag__link home-mag__read">Read →</span>
+            </Link>
+          </div>
 
           <div className="home-mag__featured">
             <Link to={WHOSE_HOME_IS_IT_ARTICLE_PATH} className="home-mag__feature-main">

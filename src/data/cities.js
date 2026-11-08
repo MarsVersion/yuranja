@@ -7,6 +7,7 @@ import {
   museoSoumayaMexicoCity,
   nationalArtCenterTokyo,
   neueNationalgalerieBerlin,
+  osakaEbisubashi,
   seoulZeedoo,
   stockholmMemorycatcher,
   TaipeiImg,
@@ -15,6 +16,16 @@ import {
 
 /** Shared editorial imagery from the original layout (architecture / spaces). */
 export const featuredCities = [
+  {
+    slug: 'osaka',
+    name: 'Osaka',
+    district: 'Nakanoshima & Umeda',
+    blurb: 'A black cube museum, an underground national collection and a sky-high fresco museum.',
+    image: osakaEbisubashi,
+    imageAlt: 'Three people in cosplay pose in front of illuminated signs in Osaka.',
+    imageCreditTitle: 'Osaka',
+    imageCreditPhoto: 'Photo: Yuranja.',
+  },
   {
     slug: 'seoul',
     name: 'Seoul',
