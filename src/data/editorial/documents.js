@@ -12,6 +12,13 @@ import { spiritWorldThegalleryDocument } from './spiritWorldThegallery.js'
 import { takingTimeToListenDocument } from './takingTimeToListen.js'
 import { whenSundayMuseumLeavesTheScreenDocument } from './whenSundayMuseumLeavesTheScreen.js'
 import { whoseHomeIsItDocument } from './whoseHomeIsIt.js'
+import {
+  ANGELS_AND_MARA_PATH,
+  ANOTHER_BIENNALE_PATH,
+  BANGKOK_JEWELS_PATH,
+  SACRED_MOUNTAIN_PATH,
+  bangkokDocuments,
+} from './bangkokSeries.js'
 
 const preisDerNationalgalerie = getExhibitionBySlug('preis-der-nationalgalerie-2026')
 
@@ -242,6 +249,7 @@ const editorialBoardIntroBlocks = [
 ]
 
 export const editorialDocuments = [
+  ...bangkokDocuments,
   whenSundayMuseumLeavesTheScreenDocument,
   spiritWorldThegalleryDocument,
   takingTimeToListenDocument,
@@ -467,6 +475,10 @@ export function getEditorialDocuments() {
 
 /** Articles listed on /journal, in display order. */
 export const JOURNAL_ARTICLE_PATHS = [
+  ANOTHER_BIENNALE_PATH,
+  ANGELS_AND_MARA_PATH,
+  BANGKOK_JEWELS_PATH,
+  SACRED_MOUNTAIN_PATH,
   '/journal/spirit-world-thegallery-asia-now-paris',
   '/journal/hello-90',
   '/journal/whose-home-is-it',
@@ -542,6 +554,14 @@ export function editorialJsonLd(doc) {
 /** @param {typeof editorialDocuments[number]} doc */
 export function editorialSummaryHtml(doc) {
   let html = articleToSummaryHtml(doc)
+
+  if (doc.seriesLink) {
+    html = `<p><a href="${escapeHtml(doc.seriesLink.to)}">${escapeHtml(doc.seriesLink.label)}</a></p>\n${html}`
+  }
+
+  if (doc.nextLink) {
+    html += `\n<p><a href="${escapeHtml(doc.nextLink.to)}">${escapeHtml(doc.nextLink.label)}</a></p>`
+  }
 
   if (doc.sections?.length) {
     html += doc.sections

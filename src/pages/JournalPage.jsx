@@ -15,13 +15,14 @@ const pageImages = {
 }
 
 function journalImage(doc) {
-  const src = doc.figure?.src || doc.socialImage || pageImages[doc.path]
+  const image = doc.journalImage || doc.figure
+  const src = image?.src || doc.socialImage || pageImages[doc.path]
   if (!src) return null
   return {
     src,
-    alt: doc.figure?.alt ?? doc.title,
-    width: doc.figure?.width,
-    height: doc.figure?.height,
+    alt: image?.alt ?? doc.title,
+    width: image?.width,
+    height: image?.height,
   }
 }
 

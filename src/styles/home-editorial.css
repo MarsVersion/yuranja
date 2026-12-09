@@ -126,6 +126,144 @@
   padding-top: clamp(2.04rem, 4.284vw, 3.57rem);
 }
 
+/* Bangkok special — first-screen cover. */
+
+.home-mag__bangkok {
+  color: inherit;
+  display: block;
+  margin-inline: auto;
+  max-width: 1440px;
+  padding: 0.85rem 1.5rem 1.15rem;
+  text-decoration: none;
+}
+
+.home-mag__bangkok:focus-visible {
+  outline: 2px solid var(--home-orange);
+  outline-offset: 4px;
+}
+
+.home-mag__bangkok-kicker {
+  color: var(--home-orange);
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--mag-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  gap: 0.35rem 1rem;
+  justify-content: space-between;
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.home-mag__bangkok-kicker p {
+  margin: 0;
+}
+
+.home-mag__bangkok-kicker p:last-child {
+  margin-left: auto;
+}
+
+.home-mag__bangkok-grid {
+  align-items: start;
+  display: grid;
+  gap: 1.35rem;
+  margin-top: 1.35rem;
+  min-width: 0;
+}
+
+.home-mag__bangkok-grid > * {
+  min-width: 0;
+}
+
+.home-mag__bangkok-title {
+  font-family: var(--mag-serif);
+  font-size: clamp(2.85rem, 4.85vw, 5.35rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 0.9;
+  margin: 0;
+  max-width: 7.15em;
+}
+
+.home-mag__bangkok-intro {
+  font-family: var(--mag-sans);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.45;
+  margin: 1.35rem 0 0;
+  max-width: 24rem;
+}
+
+.home-mag__bangkok-intro-break {
+  display: inline;
+}
+
+.home-mag__bangkok-figure {
+  margin: 0;
+}
+
+.home-mag__bangkok-figure img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.home-mag > .bangkok-special + .home-mag__section {
+  padding-top: clamp(2.75rem, 5vw, 4.5rem);
+}
+
+@media (min-width: 768px) {
+  .home-mag__bangkok {
+    padding-inline: 5rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .home-mag__bangkok {
+    padding-bottom: 0;
+    padding-top: 1.05rem;
+  }
+
+  .home-mag__bangkok-grid {
+    align-items: start;
+    gap: 1.5rem 2.25rem;
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+    margin-top: 1.65rem;
+  }
+
+  .home-mag__bangkok-intro-break {
+    display: block;
+  }
+
+  .home-mag__bangkok-figure img {
+    height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-mag__bangkok-kicker {
+    align-items: flex-start;
+    flex-direction: column;
+    letter-spacing: 0.12em;
+  }
+
+  .home-mag__bangkok-kicker p:last-child {
+    margin-left: 0;
+  }
+
+  .home-mag__bangkok-title {
+    font-size: clamp(2.05rem, 8.6vw, 2.55rem);
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-mag__bangkok {
+    transition: none;
+  }
+}
+
 .landing-identity {
   align-items: center;
   display: flex;

@@ -59,6 +59,8 @@ export function ExhibitionDetailPage() {
     description,
     yuranjaNote,
     tags,
+    essayPath,
+    essayLabel,
   } = exhibition
 
   const dateLabel = formatExhibitionDates(dates)
@@ -122,6 +124,14 @@ export function ExhibitionDetailPage() {
             <EditorialLabel variant="accent">Yuranja note</EditorialLabel>
             <p className="exhibition-detail__prose font-sans text-base md:text-lg">{yuranjaNote}</p>
           </section>
+        ) : null}
+
+        {essayPath ? (
+          <p className="mt-10 font-serif text-2xl leading-snug md:text-3xl">
+            <Link to={essayPath} className="exhibition-detail__link underline underline-offset-4">
+              {essayLabel || 'Read the Journal essay'}
+            </Link>
+          </p>
         ) : null}
 
         {tags?.length ? (

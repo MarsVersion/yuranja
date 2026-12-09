@@ -1,0 +1,269 @@
+.bangkok-special {
+  --special-accent: var(--home-orange, #c84a00);
+  --special-ink: var(--home-text, #22181a);
+  --special-rule: color-mix(in srgb, var(--special-ink) 22%, transparent);
+  --special-serif: 'Cormorant Garamond', Georgia, serif;
+  --special-sans: Satoshi, sans-serif;
+  --special-gutter: 1.5rem;
+  color: var(--special-ink);
+}
+
+.bangkok-special__cover {
+  margin-inline: auto;
+  max-width: 1440px;
+  padding-bottom: 0;
+  padding-inline: var(--special-gutter);
+  padding-top: 0.85rem;
+}
+
+.bangkok-special__kicker {
+  color: var(--special-accent);
+  display: flex;
+  flex-wrap: wrap;
+  font-family: var(--special-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  gap: 0.35rem 1rem;
+  justify-content: space-between;
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.bangkok-special__kicker p {
+  color: var(--special-accent);
+  margin: 0;
+}
+
+.bangkok-special__kicker p:last-child {
+  margin-left: auto;
+}
+
+.bangkok-special__cover-grid,
+.bangkok-special__inside-grid {
+  display: grid;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+.bangkok-special__cover-grid > *,
+.bangkok-special__inside-grid > * {
+  min-width: 0;
+}
+
+.bangkok-special__cover-grid {
+  align-items: start;
+  margin-top: 1.35rem;
+}
+
+.bangkok-special__title,
+.bangkok-special__inside-title,
+.bangkok-special__lead-title,
+.bangkok-special__row-title {
+  font-family: var(--special-serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.bangkok-special__title {
+  font-size: clamp(3rem, 5.5vw, 5.65rem);
+  line-height: 0.86;
+  margin: 0;
+  max-width: none;
+}
+
+.bangkok-special__intro {
+  font-family: var(--special-sans);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.45;
+  margin: 1.35rem 0 0;
+  max-width: 24rem;
+}
+
+.bangkok-special__intro-break {
+  display: inline;
+}
+
+.bangkok-special__hero,
+.bangkok-special__atrium {
+  margin: 0;
+}
+
+.bangkok-special__hero img,
+.bangkok-special__atrium img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.bangkok-special__inside {
+  background: var(--yrj-ivory, #f3eee7);
+  padding-bottom: 3.25rem;
+  padding-top: 1.85rem;
+}
+
+.bangkok-special__inside-grid {
+  margin-inline: auto;
+  max-width: 1440px;
+  padding-inline: var(--special-gutter);
+}
+
+.bangkok-special__inside-title {
+  font-size: clamp(2.6rem, 3.4vw, 3.85rem);
+  line-height: 0.95;
+  margin: 0 0 0.85rem;
+}
+
+.bangkok-special__lead,
+.bangkok-special__row {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bangkok-special__lead {
+  border-bottom: 1px solid var(--special-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-bottom: 1.15rem;
+}
+
+.bangkok-special__essay {
+  margin-bottom: 0.35rem;
+}
+
+.bangkok-special__essay,
+.bangkok-special__num {
+  color: var(--special-accent);
+  font-family: var(--special-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.bangkok-special__lead-title {
+  font-size: clamp(2.35rem, 3.15vw, 3.55rem);
+  line-height: 0.98;
+}
+
+.bangkok-special__lead-sub,
+.bangkok-special__row-sub {
+  font-family: var(--special-serif);
+  font-size: clamp(1.15rem, 0.4vw + 1.05rem, 1.4rem);
+  line-height: 1.25;
+}
+
+.bangkok-special__rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bangkok-special__row {
+  align-items: baseline;
+  border-bottom: 1px solid var(--special-rule);
+  display: grid;
+  gap: 0.2rem 0.85rem;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  padding: 0.95rem 0 1.05rem;
+}
+
+.bangkok-special__row-title,
+.bangkok-special__row-sub {
+  display: block;
+}
+
+.bangkok-special__row-title {
+  font-size: clamp(1.35rem, 0.6vw + 1.1rem, 1.72rem);
+  line-height: 1.12;
+}
+
+.bangkok-special__row-sub {
+  margin-top: 0.2rem;
+}
+
+.bangkok-special__lead:hover .bangkok-special__lead-title,
+.bangkok-special__row:hover .bangkok-special__row-title,
+.bangkok-special__lead:focus-visible .bangkok-special__lead-title,
+.bangkok-special__row:focus-visible .bangkok-special__row-title {
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.bangkok-special__lead:focus-visible,
+.bangkok-special__row:focus-visible {
+  outline: 2px solid var(--special-accent);
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .bangkok-special {
+    --special-gutter: 5rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .bangkok-special__cover {
+    padding-top: 0.7rem;
+  }
+
+  .bangkok-special__cover-grid {
+    align-items: start;
+    gap: 1.25rem 1.75rem;
+    grid-template-columns: minmax(0, 0.3fr) minmax(0, 0.7fr);
+    margin-top: 1.15rem;
+  }
+
+  .bangkok-special__intro-break {
+    display: block;
+  }
+
+  .bangkok-special__inside {
+    padding-bottom: 3.5rem;
+    padding-top: 1.65rem;
+  }
+
+  .bangkok-special__inside-grid {
+    align-items: start;
+    gap: 1.5rem 2.75rem;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  }
+
+  .bangkok-special__lead {
+    padding-bottom: 0.85rem;
+  }
+
+  .bangkok-special__row-title {
+    font-size: 1.42rem;
+  }
+
+  .bangkok-special__row {
+    padding: 0.85rem 0 0.95rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .bangkok-special__kicker {
+    align-items: flex-start;
+    flex-direction: column;
+    letter-spacing: 0.12em;
+  }
+
+  .bangkok-special__kicker p:last-child {
+    margin-left: 0;
+  }
+
+  .bangkok-special__title {
+    font-size: clamp(2.05rem, 8.6vw, 2.55rem);
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bangkok-special a {
+    transition: none;
+  }
+}

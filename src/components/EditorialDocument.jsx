@@ -17,6 +17,17 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
 
   return (
     <article className="page-atmosphere mx-auto max-w-[1440px] px-6 py-16 pb-32 md:px-20 md:py-24 md:pb-40">
+      {doc.seriesLink ? (
+        <p className="mb-10 font-serif text-xl leading-snug md:text-2xl">
+          <Link
+            to={doc.seriesLink.to}
+            className="page-link underline underline-offset-4 transition-opacity hover:opacity-75"
+          >
+            {doc.seriesLink.label}
+          </Link>
+        </p>
+      ) : null}
+
       {heroSrc && doc.figure && compactImages ? (
         <div className="max-w-[730px]">
           <figure className="editorial-figure--compact">
@@ -101,6 +112,17 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
           <BlockKey key={`${doc.id}-${index}`} block={block} compactImages={compactImages} />
         ))}
       </div>
+
+      {doc.nextLink ? (
+        <p className="mt-16 max-w-[730px] border-t border-line pt-10 font-serif text-2xl leading-snug md:text-3xl">
+          <Link
+            to={doc.nextLink.to}
+            className="page-link no-underline underline-offset-4 transition-opacity hover:underline hover:opacity-75"
+          >
+            {doc.nextLink.label}
+          </Link>
+        </p>
+      ) : null}
 
       {doc.related?.length ? (
         <section className="page-divider mt-16 max-w-[730px] border-t pt-16">

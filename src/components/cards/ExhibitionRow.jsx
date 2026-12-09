@@ -3,7 +3,7 @@ import { formatExhibitionDates, getExhibitionCategory } from '../../data/exhibit
 
 export function ExhibitionRow({ exhibition, to, category, subtitle }) {
   const { slug, title, venue, city, dates } = exhibition
-  const dateLabel = formatExhibitionDates(dates, 'short')
+  const dateLabel = exhibition.dateDisplay || formatExhibitionDates(dates, 'short')
   const label = category ?? getExhibitionCategory(exhibition)
 
   return (
@@ -12,12 +12,14 @@ export function ExhibitionRow({ exhibition, to, category, subtitle }) {
         <p className="exhibitions-index__row-category font-sans text-caption font-semibold uppercase">
           {label}
         </p>
-        <time
-          className="exhibitions-index__row-dates font-sans text-caption font-semibold uppercase"
-          dateTime={dates.start}
-        >
-          {dateLabel}
-        </time>
+        {dateLabel ? (
+          <time
+            className="exhibitions-index__row-dates font-sans text-caption font-semibold uppercase"
+            dateTime={dates?.start || undefined}
+          >
+            {dateLabel}
+          </time>
+        ) : null}
       </div>
       <div className="exhibitions-index__row-body">
         <div>

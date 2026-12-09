@@ -376,6 +376,24 @@
 
 /* —— Journal index —— */
 
+/* Bangkok special and its four essays — homepage pale blue, existing type and spacing. */
+.site-shell--bangkok {
+  --color-canvas: #deebf9;
+  --color-surface-muted: #d3e4f6;
+  --page-bg: #deebf9;
+  --page-header-bg: rgb(222 235 249 / 0.95);
+  --page-footer-bg: #deebf9;
+  --page-border: color-mix(in srgb, #22181a 14%, transparent);
+  --color-line: color-mix(in srgb, #22181a 14%, transparent);
+
+  background: var(--page-bg);
+}
+
+.site-shell--home:has(.bangkok-special) .site-header,
+.site-shell--bangkok:has(.bangkok-special) .site-header {
+  border-bottom: 1px solid color-mix(in srgb, #22181a 22%, transparent);
+}
+
 .site-shell--journal-index {
   --color-canvas: #bebdb8;
   --color-line: rgb(0 0 0 / 0.22);

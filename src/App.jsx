@@ -49,6 +49,17 @@ import {
   TakingTimeToListenArticle,
 } from './pages/TakingTimeToListenArticle'
 import { JOURNAL_PATH, JournalPage } from './pages/JournalPage'
+import { BANGKOK_SPECIAL_PAGE_PATH } from './pages/BangkokSpecialPage'
+import {
+  ANGELS_AND_MARA_ARTICLE_PATH,
+  ANOTHER_BIENNALE_ARTICLE_PATH,
+  AnotherBiennaleArticle,
+  AngelsAndMaraArticle,
+  BANGKOK_JEWELS_ARTICLE_PATH,
+  BangkokJewelsArticle,
+  SACRED_MOUNTAIN_ARTICLE_PATH,
+  SacredMountainArticle,
+} from './pages/BangkokArticles'
 import {
   SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH,
   SpiritWorldThegalleryArticle,
@@ -76,6 +87,11 @@ export default function App() {
           <Route path="about/editorial-board" element={<EditorialBoardPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path={JOURNAL_PATH.slice(1)} element={<JournalPage />} />
+          <Route path={BANGKOK_SPECIAL_PAGE_PATH.slice(1)} element={<Navigate to="/" replace />} />
+          <Route path={ANOTHER_BIENNALE_ARTICLE_PATH.slice(1)} element={<AnotherBiennaleArticle />} />
+          <Route path={ANGELS_AND_MARA_ARTICLE_PATH.slice(1)} element={<AngelsAndMaraArticle />} />
+          <Route path={BANGKOK_JEWELS_ARTICLE_PATH.slice(1)} element={<BangkokJewelsArticle />} />
+          <Route path={SACRED_MOUNTAIN_ARTICLE_PATH.slice(1)} element={<SacredMountainArticle />} />
           <Route
             path={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH.slice(1)}
             element={<SpiritWorldThegalleryArticle />}

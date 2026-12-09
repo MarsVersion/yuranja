@@ -193,6 +193,10 @@ export function getVisibilityPages() {
         <p>Selective guide to exhibitions, cities, art spaces, people, and editorial stories.</p>
         <ul>
           <li>
+            <a href="/">Bangkok, Beyond the Biennale</a>
+            — Another Biennale, Really? · Angels &amp; Mara · Bangkok and Its Jewels · The Sacred Mountain
+          </li>
+          <li>
             <a href="/journal/when-sunday-museum-leaves-the-screen">When Sunday Museum Leaves the Screen</a>
             — NHK Sunday Museum 50th Anniversary Exhibition, Nakanoshima Museum of Art, Osaka
           </li>
@@ -383,6 +387,7 @@ export function getVisibilityPages() {
   }
 
   for (const doc of getEditorialDocuments()) {
+    if (pages.some((page) => page.path === doc.path)) continue
     const headline = doc.subtitle ? `${doc.title} — ${doc.subtitle}` : doc.title
     pages.push({
       path: doc.path,

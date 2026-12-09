@@ -10,6 +10,7 @@ import { SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH } from './SpiritWorldThegalleryArt
 import { TAKING_TIME_TO_LISTEN_ARTICLE_PATH } from './TakingTimeToListenArticle'
 import { WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH } from './WhenSundayMuseumLeavesTheScreenArticle'
 import { WHOSE_HOME_IS_IT_ARTICLE_PATH } from './WhoseHomeIsItArticle'
+import { BangkokSpecialPage } from './BangkokSpecialPage'
 import { aesfYuranja, cattelanExhibition } from '../assets/images.js'
 import { SPIRIT_WORLD_BOOTH_IMAGE } from '../data/editorial/spiritWorldThegallery.js'
 import { ISHIDA_FLY_IMAGE } from '../data/editorial/whenSundayMuseumLeavesTheScreen.js'
@@ -53,47 +54,7 @@ const cityBySlug = Object.fromEntries(citiesOfTheMonth.map((city) => [city.slug,
 export function HomePage() {
   return (
     <div className="home-mag">
-      {/* Section 1 — Hero */}
-      <section className="home-mag__hero-block">
-        <div className="landing-identity">
-          <h1 className="yuranja-logo font-serif">YURANJA</h1>
-
-          <p className="hero-tagline font-sans">
-            <span>Curated exhibitions. Zero noise.</span>
-          </p>
-
-          <div className="wanderer-logo" aria-hidden="true">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 178 266"
-              width="71"
-              height="106"
-              focusable="false"
-            >
-              <path
-                className="a svg-elem-1"
-                d="m64 37c0.9 13.6 18.5 25.6 29 22 9.2-3.2 16.3-18.8 12-29.6-4.2-10.5-17.6-17.5-28.4-13.2"
-              />
-              <path
-                className="a svg-elem-2"
-                d="m88 72c15 21 18 52 8 82-6 18-16 35-28 51"
-              />
-              <path
-                className="a svg-elem-3"
-                d="m73 71c-6.4-0.2-27.4 9.3-38.6 28.2-11.2 19-9.4 42.1-6.1 47.6"
-              />
-              <path
-                className="a svg-elem-4"
-                d="m71 201c-14 17-27 33-36 44-7 9-1 17 12 13"
-              />
-              <path
-                className="a svg-elem-5"
-                d="m62 159c10.8-1.6 46 52 69 89 7 11 27.9 12.8 30 1"
-              />
-            </svg>
-          </div>
-        </div>
-      </section>
+      <BangkokSpecialPage />
 
       {/* Section 2 — Featured */}
       <section id="featured" className="home-mag__section">
