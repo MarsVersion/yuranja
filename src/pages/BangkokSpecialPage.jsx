@@ -23,11 +23,43 @@ function Headline() {
   )
 }
 
+function HomeBanner() {
+  return (
+    <article className="bangkok-banner">
+      <div className="bangkok-banner__frame">
+        <img
+          src={BANGKOK_SPECIAL_HERO}
+          alt={BANGKOK_SPECIAL_HERO_ALT}
+          width={2216}
+          height={1398}
+        />
+        <div className="bangkok-banner__shade" aria-hidden="true" />
+      </div>
+      <div className="bangkok-banner__copy">
+        <p className="bangkok-banner__kicker">Yuranja special · Bangkok 2026</p>
+        <h1 className="bangkok-banner__title">
+          <Link to={BANGKOK_SPECIAL_PATH}>
+            <span>Bangkok,</span>
+            <span>Beyond the</span>
+            <span>Biennale</span>
+          </Link>
+        </h1>
+        <p className="bangkok-banner__support">
+          Four essays. One city. Beyond the exhibition map.
+        </p>
+        <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-banner__explore">
+          Explore the four essays
+        </Link>
+      </div>
+    </article>
+  )
+}
+
 export function BangkokSpecialPage({ variant = 'page' }) {
-  const isHome = variant === 'home'
+  if (variant === 'home') return <HomeBanner />
 
   return (
-    <article className={isHome ? 'bangkok-special bangkok-special--home' : 'bangkok-special'}>
+    <article className="bangkok-special">
       <header className="bangkok-special__cover">
         <div className="bangkok-special__cover-grid">
           <div className="bangkok-special__kicker">
@@ -37,48 +69,25 @@ export function BangkokSpecialPage({ variant = 'page' }) {
           <div className="bangkok-special__copy">
             <div className="bangkok-special__copy-body">
               <h1 className="bangkok-special__title">
-                {isHome ? (
-                  <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__title-link">
-                    <Headline />
-                  </Link>
-                ) : (
-                  <Headline />
-                )}
+                <Headline />
               </h1>
               <p className="bangkok-special__intro">
                 Four essays on exhibitions, institutions
                 <span className="bangkok-special__intro-break"> and the art of looking beyond the map.</span>
               </p>
             </div>
-            {isHome ? (
-              <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__explore">
-                Explore the special
-              </Link>
-            ) : null}
           </div>
           <figure className="bangkok-special__hero">
-            {isHome ? (
-              <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__hero-link">
-                <img
-                  src={BANGKOK_SPECIAL_HERO}
-                  alt={BANGKOK_SPECIAL_HERO_ALT}
-                  width={2216}
-                  height={1398}
-                />
-              </Link>
-            ) : (
-              <img
-                src={BANGKOK_SPECIAL_HERO}
-                alt={BANGKOK_SPECIAL_HERO_ALT}
-                width={2216}
-                height={1398}
-              />
-            )}
+            <img
+              src={BANGKOK_SPECIAL_HERO}
+              alt={BANGKOK_SPECIAL_HERO_ALT}
+              width={2216}
+              height={1398}
+            />
           </figure>
         </div>
       </header>
 
-      {isHome ? null : (
       <section className="bangkok-special__inside" aria-labelledby="bangkok-inside-heading">
         <div className="bangkok-special__inside-grid">
           <div>
@@ -118,7 +127,6 @@ export function BangkokSpecialPage({ variant = 'page' }) {
           </div>
         </div>
       </section>
-      )}
     </article>
   )
 }

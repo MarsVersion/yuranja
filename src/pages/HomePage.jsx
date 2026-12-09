@@ -61,7 +61,7 @@ export function HomePage() {
         <div className="home-mag__wrap">
           <Link
             to={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH}
-            className="home-mag__journal-entry"
+            className="home-mag__journal-entry home-mag__journal-entry--quiet"
           >
             <p className="home-mag__label">Exhibitions</p>
             <div className="home-mag__journal-entry-image">

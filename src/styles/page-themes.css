@@ -390,6 +390,7 @@
 }
 
 .site-shell--home:has(.bangkok-special) .site-header,
+.site-shell--home:has(.bangkok-banner) .site-header,
 .site-shell--bangkok:has(.bangkok-special) .site-header,
 .site-shell--bangkok-special .site-header {
   border-bottom: 1px solid color-mix(in srgb, #22181a 22%, transparent);

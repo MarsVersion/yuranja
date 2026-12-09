@@ -104,25 +104,29 @@
   text-underline-offset: 0.08em;
 }
 
+.bangkok-special--home .bangkok-special__copy-body {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
 .bangkok-special__explore {
-  background: var(--special-ink);
-  color: #f4efe8;
+  color: var(--special-ink);
   display: inline-block;
   font-family: var(--special-sans);
-  font-size: 0.782rem;
+  font-size: 1.125rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  line-height: 1;
-  margin-top: 1.15rem;
-  padding: 0.828rem 1.035rem;
-  text-decoration: none;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  margin-top: 2.15rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
   text-transform: uppercase;
 }
 
 .bangkok-special__explore:hover,
 .bangkok-special__explore:focus-visible {
-  background: #3a3032;
-  color: #fff;
+  text-decoration-thickness: 2px;
 }
 
 .bangkok-special__title-link:focus-visible,
@@ -381,8 +385,35 @@
     margin-right: calc(var(--special-gutter) * -1);
   }
 
+  .bangkok-special--home .bangkok-special__hero {
+    margin-right: 0;
+  }
+
   .bangkok-special__explore {
-    margin-top: 1rem;
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    margin-top: 1.75rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .bangkok-special--home .bangkok-special__cover {
+    margin-inline: auto;
+    max-width: 1400px;
+    padding-inline: clamp(1.25rem, 4vw, 5rem);
+  }
+
+  .bangkok-special--home .bangkok-special__cover-grid {
+    column-gap: clamp(1.75rem, 3vw, 3rem);
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  }
+
+  .bangkok-special--home .bangkok-special__kicker p:last-child {
+    padding-right: 0;
+  }
+
+  .bangkok-special--home .bangkok-special__hero {
+    align-self: start;
   }
 }
 

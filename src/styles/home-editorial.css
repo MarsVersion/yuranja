@@ -209,9 +209,163 @@
   width: 100%;
 }
 
-.home-mag > .bangkok-special--home + .home-mag__section {
+.home-mag > .bangkok-banner + .home-mag__section {
   background: var(--yrj-ivory, #f3eee7);
-  padding-top: clamp(3.25rem, 5vw, 4.75rem);
+  padding-top: clamp(3.5rem, 7.35vw, 9.5rem);
+}
+
+.bangkok-banner {
+  position: relative;
+  margin-top: max(0px, calc(7.35vw - 72px * 0.85));
+  color: #f6f1ea;
+}
+
+.bangkok-banner__frame {
+  position: relative;
+  aspect-ratio: 2000 / 850;
+  overflow: hidden;
+  background: #161214;
+}
+
+.bangkok-banner__frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.bangkok-banner__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(14 11 12 / 0.78) 0%,
+    rgb(14 11 12 / 0.5) 24%,
+    rgb(14 11 12 / 0.16) 46%,
+    transparent 64%
+  );
+  pointer-events: none;
+}
+
+.bangkok-banner__copy {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  left: clamp(1.25rem, 4vw, 5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: min(36rem, 46%);
+}
+
+.bangkok-banner__kicker {
+  margin: 0;
+  font-family: var(--mag-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.bangkok-banner__title {
+  margin: 0.85rem 0 0;
+  font-family: var(--mag-serif);
+  font-size: clamp(3.15rem, 4.7vw, 6.35rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.86;
+}
+
+.bangkok-banner__title span {
+  display: block;
+}
+
+.bangkok-banner__title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bangkok-banner__title a:hover {
+  text-decoration: none;
+}
+
+.bangkok-banner__title a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.08em;
+}
+
+.bangkok-banner__support {
+  max-width: 28rem;
+  margin: 1.15rem 0 0;
+  font-family: var(--mag-sans);
+  font-size: clamp(1rem, 0.35vw + 0.95rem, 1.2rem);
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.bangkok-banner__explore {
+  align-self: flex-start;
+  margin-top: 1.6rem;
+  color: inherit;
+  font-family: var(--mag-sans);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+  text-transform: uppercase;
+}
+
+.bangkok-banner__explore:hover,
+.bangkok-banner__explore:focus-visible,
+.bangkok-banner__title a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+.bangkok-banner__explore:focus-visible,
+.bangkok-banner__title a:focus-visible {
+  outline: 2px solid #f6f1ea;
+  outline-offset: 4px;
+}
+
+@media (max-width: 759px) {
+  .bangkok-banner {
+    color: #22181a;
+  }
+
+  .bangkok-banner__frame {
+    aspect-ratio: 1 / 1;
+  }
+
+  .bangkok-banner__frame img {
+    object-position: 100% 34%;
+  }
+
+  .bangkok-banner__shade {
+    display: none;
+  }
+
+  .bangkok-banner__copy {
+    position: static;
+    max-width: none;
+    display: block;
+    padding: 1.35rem 1.25rem 1.7rem;
+    background: #deebf9;
+  }
+
+  .bangkok-banner__title {
+    font-size: clamp(2.7rem, 12vw, 3.4rem);
+  }
+
+  .bangkok-banner__explore,
+  .bangkok-banner__title a:focus-visible {
+    outline-color: #22181a;
+  }
 }
 
 @media (min-width: 768px) {
@@ -604,6 +758,29 @@
   color: inherit;
   display: block;
   text-decoration: none;
+}
+
+@media (min-width: 900px) {
+  .home-mag__journal-entry--quiet {
+    align-items: start;
+    column-gap: 2.25rem;
+    display: grid;
+    grid-template-columns: minmax(16rem, 26rem) minmax(0, 1fr);
+  }
+
+  .home-mag__journal-entry--quiet > .home-mag__label {
+    grid-column: 1 / -1;
+  }
+
+  .home-mag__journal-entry--quiet > .home-mag__journal-entry-image {
+    grid-column: 1;
+    grid-row: 2 / span 4;
+    margin-top: 1rem;
+  }
+
+  .home-mag__journal-entry--quiet > .home-mag__journal-entry-title {
+    margin-top: 1rem;
+  }
 }
 
 .home-mag__journal-entry-image {
