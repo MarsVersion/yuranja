@@ -390,8 +390,23 @@
 }
 
 .site-shell--home:has(.bangkok-special) .site-header,
-.site-shell--bangkok:has(.bangkok-special) .site-header {
+.site-shell--bangkok:has(.bangkok-special) .site-header,
+.site-shell--bangkok-special .site-header {
   border-bottom: 1px solid color-mix(in srgb, #22181a 22%, transparent);
+}
+
+.site-shell--bangkok-special {
+  --color-canvas: #deebf9;
+  --color-ink: #22181a;
+  --page-bg: #deebf9;
+  --page-text: #22181a;
+  --page-body: #22181a;
+  --page-border: color-mix(in srgb, #22181a 14%, transparent);
+  --page-header-bg: rgb(222 235 249 / 0.95);
+  --page-footer-bg: #f3eee7;
+
+  background: var(--page-bg);
+  color: var(--page-text);
 }
 
 .site-shell--journal-index {

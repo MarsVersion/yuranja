@@ -1,5 +1,6 @@
 import {
   aesfYuranja,
+  bangkokChaoPhraya,
   cattelanExhibition,
   edVanDerElsken,
   guggenheimMuseumNewYork,
@@ -16,6 +17,15 @@ import {
 
 /** Shared editorial imagery from the original layout (architecture / spaces). */
 export const featuredCities = [
+  {
+    slug: 'bangkok',
+    name: 'Bangkok',
+    district: 'Chinatown, Sukhumvit & Yan Nawa',
+    blurb: 'A Chinatown kunsthalle, a new contemporary museum and an artist-led gallery.',
+    image: bangkokChaoPhraya,
+    imageAlt:
+      'Night view of the Chao Phraya River in Bangkok, with illuminated boats on the water and high-rise buildings along both banks',
+  },
   {
     slug: 'osaka',
     name: 'Osaka',

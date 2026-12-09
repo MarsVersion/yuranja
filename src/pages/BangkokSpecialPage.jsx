@@ -13,39 +13,72 @@ export const BANGKOK_SPECIAL_PAGE_PATH = BANGKOK_SPECIAL_PATH
 
 const [lead, ...following] = BANGKOK_ARTICLES
 
-export function BangkokSpecialPage() {
+function Headline() {
   return (
-    <article className="bangkok-special">
+    <>
+      <span className="bangkok-special__line">Bangkok,</span>
+      <span className="bangkok-special__line">Beyond the</span>
+      <span className="bangkok-special__line">Biennale</span>
+    </>
+  )
+}
+
+export function BangkokSpecialPage({ variant = 'page' }) {
+  const isHome = variant === 'home'
+
+  return (
+    <article className={isHome ? 'bangkok-special bangkok-special--home' : 'bangkok-special'}>
       <header className="bangkok-special__cover">
-        <div className="bangkok-special__kicker">
-          <p>Yuranja special</p>
-          <p>Bangkok · 2026</p>
-        </div>
         <div className="bangkok-special__cover-grid">
-          <div>
-            <h1 className="bangkok-special__title">
-              Bangkok,
-              <br />
-              Beyond the
-              <br />
-              Biennale
-            </h1>
-            <p className="bangkok-special__intro">
-              Four essays on exhibitions, institutions
-              <span className="bangkok-special__intro-break"> and the art of looking beyond the map.</span>
-            </p>
+          <div className="bangkok-special__kicker">
+            <p>Yuranja special</p>
+            <p>Bangkok · 2026</p>
+          </div>
+          <div className="bangkok-special__copy">
+            <div className="bangkok-special__copy-body">
+              <h1 className="bangkok-special__title">
+                {isHome ? (
+                  <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__title-link">
+                    <Headline />
+                  </Link>
+                ) : (
+                  <Headline />
+                )}
+              </h1>
+              <p className="bangkok-special__intro">
+                Four essays on exhibitions, institutions
+                <span className="bangkok-special__intro-break"> and the art of looking beyond the map.</span>
+              </p>
+            </div>
+            {isHome ? (
+              <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__explore">
+                Explore the special
+              </Link>
+            ) : null}
           </div>
           <figure className="bangkok-special__hero">
-            <img
-              src={BANGKOK_SPECIAL_HERO}
-              alt={BANGKOK_SPECIAL_HERO_ALT}
-              width={2216}
-              height={1398}
-            />
+            {isHome ? (
+              <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-special__hero-link">
+                <img
+                  src={BANGKOK_SPECIAL_HERO}
+                  alt={BANGKOK_SPECIAL_HERO_ALT}
+                  width={2216}
+                  height={1398}
+                />
+              </Link>
+            ) : (
+              <img
+                src={BANGKOK_SPECIAL_HERO}
+                alt={BANGKOK_SPECIAL_HERO_ALT}
+                width={2216}
+                height={1398}
+              />
+            )}
           </figure>
         </div>
       </header>
 
+      {isHome ? null : (
       <section className="bangkok-special__inside" aria-labelledby="bangkok-inside-heading">
         <div className="bangkok-special__inside-grid">
           <div>
@@ -65,6 +98,7 @@ export function BangkokSpecialPage() {
           <div className="bangkok-special__toc">
             <Link to={lead.path} className="bangkok-special__lead">
               <span className="bangkok-special__essay">Essay</span>
+              <span className="bangkok-special__lead-num">{lead.number}</span>
               <span className="bangkok-special__lead-title">{lead.title}</span>
               <span className="bangkok-special__lead-sub">{lead.subtitle}</span>
             </Link>
@@ -84,6 +118,7 @@ export function BangkokSpecialPage() {
           </div>
         </div>
       </section>
+      )}
     </article>
   )
 }

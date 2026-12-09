@@ -49,7 +49,7 @@ import {
   TakingTimeToListenArticle,
 } from './pages/TakingTimeToListenArticle'
 import { JOURNAL_PATH, JournalPage } from './pages/JournalPage'
-import { BANGKOK_SPECIAL_PAGE_PATH } from './pages/BangkokSpecialPage'
+import { BANGKOK_SPECIAL_PAGE_PATH, BangkokSpecialPage } from './pages/BangkokSpecialPage'
 import {
   ANGELS_AND_MARA_ARTICLE_PATH,
   ANOTHER_BIENNALE_ARTICLE_PATH,
@@ -87,7 +87,7 @@ export default function App() {
           <Route path="about/editorial-board" element={<EditorialBoardPage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path={JOURNAL_PATH.slice(1)} element={<JournalPage />} />
-          <Route path={BANGKOK_SPECIAL_PAGE_PATH.slice(1)} element={<Navigate to="/" replace />} />
+          <Route path={BANGKOK_SPECIAL_PAGE_PATH.slice(1)} element={<BangkokSpecialPage />} />
           <Route path={ANOTHER_BIENNALE_ARTICLE_PATH.slice(1)} element={<AnotherBiennaleArticle />} />
           <Route path={ANGELS_AND_MARA_ARTICLE_PATH.slice(1)} element={<AngelsAndMaraArticle />} />
           <Route path={BANGKOK_JEWELS_ARTICLE_PATH.slice(1)} element={<BangkokJewelsArticle />} />

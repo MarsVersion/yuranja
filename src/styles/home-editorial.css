@@ -209,8 +209,9 @@
   width: 100%;
 }
 
-.home-mag > .bangkok-special + .home-mag__section {
-  padding-top: clamp(2.75rem, 5vw, 4.5rem);
+.home-mag > .bangkok-special--home + .home-mag__section {
+  background: var(--yrj-ivory, #f3eee7);
+  padding-top: clamp(3.25rem, 5vw, 4.75rem);
 }
 
 @media (min-width: 768px) {

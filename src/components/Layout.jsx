@@ -1,5 +1,5 @@
 import { Outlet, useLocation } from 'react-router-dom'
-import { isBangkokPath } from '../data/editorial/bangkokSeries.js'
+import { BANGKOK_SPECIAL_PATH, isBangkokPath } from '../data/editorial/bangkokSeries.js'
 import { Header } from './Header'
 import { Footer } from './Footer'
 
@@ -21,6 +21,7 @@ export function Layout() {
   const isInstitutionDetail = /^\/spaces\/[^/]+$/.test(pathname) && !isCattelanArticle
   const isJournalIndex = pathname === '/journal'
   const isBangkok = isBangkokPath(pathname)
+  const isBangkokSpecial = (pathname.replace(/\/$/, '') || '/') === BANGKOK_SPECIAL_PATH
 
   return (
     <div
@@ -35,6 +36,7 @@ export function Layout() {
         isCattelanArticle && 'site-shell--cattelan-article',
         isJournalIndex && !isBangkok && 'site-shell--journal-index',
         isBangkok && 'site-shell--bangkok',
+        isBangkokSpecial && 'site-shell--bangkok-special',
       ]
         .filter(Boolean)
         .join(' ')}

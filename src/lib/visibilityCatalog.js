@@ -193,7 +193,7 @@ export function getVisibilityPages() {
         <p>Selective guide to exhibitions, cities, art spaces, people, and editorial stories.</p>
         <ul>
           <li>
-            <a href="/">Bangkok, Beyond the Biennale</a>
+            <a href="/journal/bangkok-beyond-the-biennale">Bangkok, Beyond the Biennale</a>
             — Another Biennale, Really? · Angels &amp; Mara · Bangkok and Its Jewels · The Sacred Mountain
           </li>
           <li>
@@ -266,6 +266,26 @@ export function getVisibilityPages() {
             )
             .join('\n')}
         </ul>
+      `,
+    },
+    {
+      path: '/journal/bangkok-beyond-the-biennale',
+      title: pageTitle('Bangkok, Beyond the Biennale'),
+      description:
+        'Four essays on exhibitions, institutions and the art of looking beyond the map.',
+      type: 'CollectionPage',
+      socialImage: '/images/journal/bangkok/BK%20langing2.png',
+      summaryHtml: `
+        <article>
+          <h1>Bangkok, Beyond the Biennale</h1>
+          <p>Four essays on exhibitions, institutions and the art of looking beyond the map.</p>
+          <ol>
+            <li><a href="/journal/another-biennale-really">Another Biennale, Really?</a> — New Art, Old Exhibition Formats</li>
+            <li><a href="/journal/bangkok-art-biennale-angels-and-mara">Bangkok Art Biennale – Angels &amp; Mara</a> — Encountering Māra in the City of Angels</li>
+            <li><a href="/journal/bangkok-and-its-jewels">Bangkok and Its Jewels</a> — Contemporary Art Beyond the Biennale</li>
+            <li><a href="/journal/jinjoon-lee-the-sacred-mountain">Jinjoon Lee, The Sacred Mountain – Gallery VER</a> — Can a Machine Pray?</li>
+          </ol>
+        </article>
       `,
     },
     {

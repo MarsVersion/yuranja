@@ -320,6 +320,32 @@ export const cityHotInstitutions = {
         'A favourite among artists for its thoughtful exhibitions, residencies, and commitment to emerging practices.',
     },
   ],
+  bangkok: [
+    {
+      name: 'Bangkok Kunsthalle',
+      category: 'Art Space',
+      website: 'https://www.bangkok-kunsthalle.org/',
+      address: '599 Pantachit Alley, Pom Prap, Pom Prap Sattru Phai, Bangkok 10100',
+      description:
+        'Opened in 2024 inside a former printing house in Chinatown, this raw, multi-story industrial space presents experimental contemporary exhibitions, performances, and site-specific installations by Thai and international artists.',
+    },
+    {
+      name: 'Dib Bangkok',
+      category: 'Museum',
+      website: 'https://dibbangkok.org/',
+      address: '111 Soi Sukhumvit 40, Phra Khanong, Khlong Toei, Bangkok 10110',
+      description:
+        'Opened in December 2025 inside a repurposed 1980s warehouse with a distinctive sawtooth roof, Bangkok’s first major international contemporary art museum showcases over 1,000 works from Thailand, Southeast Asia, and beyond.',
+    },
+    {
+      name: 'Gallery VER',
+      category: 'Gallery',
+      website: 'https://galleryver.com/',
+      address: '2198/10-11 Naradhiwas Rajanagarindra 22, Chong Nonsi, Yan Nawa, Bangkok 10120',
+      description:
+        'Founded in 2006 as an artist-led initiative co-created by Rirkrit Tiravanija, this high-ceilinged contemporary gallery showcases conceptually driven and experimental works across generations and media.',
+    },
+  ],
   taipei: [
     {
       name: 'Taipei Fine Arts Museum',

@@ -54,7 +54,7 @@ const cityBySlug = Object.fromEntries(citiesOfTheMonth.map((city) => [city.slug,
 export function HomePage() {
   return (
     <div className="home-mag">
-      <BangkokSpecialPage />
+      <BangkokSpecialPage variant="home" />
 
       {/* Section 2 — Featured */}
       <section id="featured" className="home-mag__section">
