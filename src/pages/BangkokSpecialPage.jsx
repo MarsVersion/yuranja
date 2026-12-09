@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom'
 import {
   BANGKOK_ARTICLES,
-  BANGKOK_SPECIAL_ATRIUM,
-  BANGKOK_SPECIAL_ATRIUM_ALT,
+  BANGKOK_SPECIAL_FRAMES,
   BANGKOK_SPECIAL_HERO,
   BANGKOK_SPECIAL_HERO_ALT,
   BANGKOK_SPECIAL_PATH,
@@ -77,32 +76,27 @@ export function BangkokSpecialPage({ variant = 'page' }) {
               </p>
             </div>
           </div>
-          <figure className="bangkok-special__hero">
-            <img
-              src={BANGKOK_SPECIAL_HERO}
-              alt={BANGKOK_SPECIAL_HERO_ALT}
-              width={2216}
-              height={1398}
-            />
-          </figure>
         </div>
       </header>
 
+      <div className="bangkok-special__frames">
+        {BANGKOK_SPECIAL_FRAMES.map((frame) => (
+          <figure key={frame.src} className="bangkok-special__frame">
+            <img
+              src={frame.src}
+              alt={frame.alt}
+              width={frame.width}
+              height={frame.height}
+            />
+          </figure>
+        ))}
+      </div>
+
       <section className="bangkok-special__inside" aria-labelledby="bangkok-inside-heading">
         <div className="bangkok-special__inside-grid">
-          <div>
-            <h2 id="bangkok-inside-heading" className="bangkok-special__inside-title">
-              Inside the special
-            </h2>
-            <figure className="bangkok-special__atrium">
-              <img
-                src={BANGKOK_SPECIAL_ATRIUM}
-                alt={BANGKOK_SPECIAL_ATRIUM_ALT}
-                width={3448}
-                height={2450}
-              />
-            </figure>
-          </div>
+          <h2 id="bangkok-inside-heading" className="bangkok-special__inside-title">
+            Inside the special
+          </h2>
 
           <div className="bangkok-special__toc">
             <Link to={lead.path} className="bangkok-special__lead">

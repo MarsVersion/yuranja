@@ -38,6 +38,33 @@ export const BANGKOK_SPECIAL_ATRIUM = bangkokImage('BK landing1.png')
 export const BANGKOK_SPECIAL_ATRIUM_ALT =
   'Looking down through the Bangkok Art and Culture Centre atrium, with Angels & Mara banners beside the escalators'
 
+export const BANGKOK_SPECIAL_FRAMES = [
+  {
+    src: bangkokImage('BK BAB BillV.png'),
+    alt: 'Two figures stand under a sheet of falling water against a black ground',
+    width: 966,
+    height: 1760,
+  },
+  {
+    src: bangkokImage('BK BAB Sylvie Selig.png'),
+    alt: 'A drawn figure holds a gun to their flower-crowned head, with a bird, a rat, and a pig at their feet',
+    width: 1610,
+    height: 2154,
+  },
+  {
+    src: bangkokImage('BK dip turell.jpeg'),
+    alt: 'A steep concrete stair rises to a small door in a cylindrical tower',
+    width: 4284,
+    height: 5712,
+  },
+  {
+    src: bangkokImage('BK VER Lee1.png'),
+    alt: 'Colored threads and data readouts spread across a black screen',
+    width: 2664,
+    height: 1532,
+  },
+]
+
 export const BANGKOK_SPECIAL_IMAGE = bangkokImage('BK BAB AESF.png')
 export const BANGKOK_SPECIAL_IMAGE_ALT =
   'Masked, costumed figures, including animal hybrids, stand in a dense green jungle'
@@ -291,6 +318,11 @@ export const angelsAndMaraDocument = {
     "alt": "Looking down through the Bangkok Art and Culture Centre atrium, with Angels & Mara banners beside the escalators",
     "width": 3448,
     "height": 2450
+  },
+  "exhibition": {
+    "category": "Review",
+    "venue": "Bangkok Art and Culture Centre",
+    "city": "Bangkok"
   },
   "nextLink": {
     "to": "/journal/bangkok-and-its-jewels",
@@ -1095,6 +1127,11 @@ export const sacredMountainDocument = {
   "figure": {
     "src": "/images/journal/bangkok/BK%20VER%20Lee3.png",
     "alt": "A black-and-white film still of three hooded figures on a dark ledge beside a waterfall"
+  },
+  "exhibition": {
+    "category": "Review",
+    "venue": "Gallery VER",
+    "city": "Bangkok"
   },
   "blocks": [
     {

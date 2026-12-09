@@ -23,22 +23,6 @@ const GUPTA_LANDING_IMAGE = `${import.meta.env.BASE_URL}images/journal/shilpa-gu
 const MEASURE_OF_AN_ERROR_LANDING_IMAGE = `${import.meta.env.BASE_URL}images/journal/seo-young-chang-polluxs-mirror.jpeg`
 const WHY_GO_IMAGE = cattelanExhibition
 
-const editorialRail = [
-  {
-    label: 'Conversation',
-    title: 'Thomas Eller on Venice',
-    text: 'Co-curator of the Mongolian Pavilion at the 2026 Biennale on curating across continents.',
-    href: THOMAS_ELLER_PAGE_PATH,
-    fullCard: true,
-  },
-  {
-    label: 'This month',
-    title: 'What to see this month',
-    text: 'Exhibitions closing soon, late openings, and rooms our editors would revisit.',
-    href: '/exhibitions',
-  },
-]
-
 const citiesCollage = [
   { slug: 'berlin', opacity: 1, subtitle: true },
   { slug: 'hong-kong', opacity: 0.18, subtitle: true },
@@ -51,304 +35,172 @@ const citiesCollage = [
 
 const cityBySlug = Object.fromEntries(citiesOfTheMonth.map((city) => [city.slug, city]))
 
+function StoryLink({ to, kicker, title, support, dek, image, alt, width, height }) {
+  return (
+    <Link to={to} className="home-split">
+      <div className="home-split__copy">
+        <p className="home-kicker">{kicker}</p>
+        <h2 className="home-split__title">{title}</h2>
+        {support ? <p className="home-story__support">{support}</p> : null}
+        {dek ? <p className="home-story__dek">{dek}</p> : null}
+      </div>
+      <figure className="home-split__figure">
+        <img src={image} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+      </figure>
+    </Link>
+  )
+}
+
 export function HomePage() {
   return (
     <div className="home-mag">
       <BangkokSpecialPage variant="home" />
 
-      {/* Section 2 — Featured */}
-      <section id="featured" className="home-mag__section">
-        <div className="home-mag__wrap">
-          <Link
-            to={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH}
-            className="home-mag__journal-entry home-mag__journal-entry--quiet"
-          >
-            <p className="home-mag__label">Exhibitions</p>
-            <div className="home-mag__journal-entry-image">
-              <img
-                src={ISHIDA_FLY_IMAGE}
-                alt="Tetsuya Ishida, A Man Who Has Lost the Ability to Fly: a man in a brown suit fused into a propeller plane, arms outstretched, held up by metal supports against a grey sky"
-                width={2506}
-                height={1774}
-                decoding="async"
-              />
-            </div>
-            <h2 className="home-mag__journal-entry-title">When Sunday Museum Leaves the Screen</h2>
-            <p className="home-mag__journal-entry-sub">
+      <section className="home-flow" id="featured" aria-label="Recent stories">
+        <Link to={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH} className="home-lead">
+          <figure className="home-lead__figure">
+            <img
+              src={ISHIDA_FLY_IMAGE}
+              alt="Tetsuya Ishida, A Man Who Has Lost the Ability to Fly: a man in a brown suit fused into a propeller plane, arms outstretched, held up by metal supports against a grey sky"
+              width={2506}
+              height={1774}
+              decoding="async"
+            />
+          </figure>
+          <div className="home-lead__shade" aria-hidden="true" />
+          <div className="home-lead__copy">
+            <p className="home-kicker">Exhibitions</p>
+            <h2 className="home-lead__title">When Sunday Museum Leaves the Screen</h2>
+            <p className="home-story__support">
               Nakanoshima Museum of Art, Osaka · 10 October–20 December 2026
             </p>
-            <p className="home-mag__journal-entry-intro">
+            <p className="home-story__dek">
               At first, the plane looks as if it’s banking across a grey sky. Then you notice the
               metal supports beneath it.
             </p>
-            <span className="home-mag__link home-mag__read">Read →</span>
-          </Link>
-
-          <Link to={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH} className="home-mag__journal-entry">
-            <p className="home-mag__label">Journal</p>
-            <div className="home-mag__journal-entry-image">
-              <img
-                src={SPIRIT_WORLD_BOOTH_IMAGE}
-                alt="THEgallery booth with a large blue-and-red painting, two tall gas-mask sculptures on poles, a dark crate topped with small white figures, and works on the white walls"
-                width={1928}
-                height={1350}
-                decoding="async"
-              />
-            </div>
-            <h2 className="home-mag__journal-entry-title">
-              SPIRIT WORLD: THEgallery at Asia NOW Paris
-            </h2>
-            <p className="home-mag__journal-entry-sub">October 19–24, 2026 · Monnaie de Paris</p>
-            <p className="home-mag__journal-entry-intro">
-              Four Buddha figures on a wartime ammunition box. Gas masks incorporated into
-              sculptures resembling hobby horses.
-            </p>
-            <span className="home-mag__link home-mag__read">Read →</span>
-          </Link>
-
-          <Link to={TAKING_TIME_TO_LISTEN_ARTICLE_PATH} className="home-mag__journal-entry">
-            <p className="home-mag__label">Exhibitions</p>
-            <div className="home-mag__journal-entry-image home-mag__journal-entry-image--compact">
-              <img
-                src={GUPTA_LANDING_IMAGE}
-                alt="Shilpa Gupta, Untitled (Don’t See, Don’t Hear, Don’t Speak): a pale stone bust on a column, its hands covering its eyes and mouth, Hamburger Bahnhof"
-                decoding="async"
-              />
-            </div>
-            <h2 className="home-mag__journal-entry-title">Taking Time to Listen</h2>
-            <p className="home-mag__journal-entry-sub">
-              Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin
-            </p>
-            <p className="home-mag__journal-entry-intro">
-              In a dark room, microphones hang from the ceiling at different heights. Songs drift
-              between them.
-            </p>
-            <span className="home-mag__link home-mag__read">Read →</span>
-          </Link>
-
-          <div className="home-mag__journal-pair">
-            <Link to={THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH} className="home-mag__journal-entry">
-              <p className="home-mag__label">Exhibitions</p>
-              <div className="home-mag__journal-entry-image home-mag__journal-entry-image--pollux">
-                <img
-                  src={MEASURE_OF_AN_ERROR_LANDING_IMAGE}
-                  alt="Seo Young Chang, Pollux’s Mirror, at Buk-Seoul Museum of Art"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <h2 className="home-mag__journal-entry-title">The Measure of an Error</h2>
-              <p className="home-mag__journal-entry-sub">
-                Inhwan Oh vs. Seo Young Chang: Human Error
-              </p>
-              <p className="home-mag__journal-entry-intro">
-                If human beings are already prone to error, what else could “human error” mean?
-              </p>
-              <span className="home-mag__link home-mag__read">Read →</span>
-            </Link>
-
-            <Link to={HELLO_90_ARTICLE_PATH} className="home-mag__journal-entry">
-              <p className="home-mag__label">Journal</p>
-              <div className="home-mag__journal-entry-image">
-                <img
-                  src={HELLO_90_LANDING_IMAGE}
-                  alt="Hojun Song, Hello 90, 2014"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <h2 className="home-mag__journal-entry-title">
-                Hojun Song, <em>Hello 90</em>
-              </h2>
-              <p className="home-mag__journal-entry-sub">
-                Interactive video installation, 2014
-              </p>
-              <p className="home-mag__journal-entry-intro">
-                A ninety-degree bow can signal respect, discipline, obedience—or something more
-                unsettling. Hojun Song’s <em>Hello 90</em> takes a familiar collective gesture apart,
-                one body at a time.
-              </p>
-              <span className="home-mag__link home-mag__read">Read →</span>
-            </Link>
           </div>
+        </Link>
 
-          <div className="home-mag__featured">
-            <Link to={WHOSE_HOME_IS_IT_ARTICLE_PATH} className="home-mag__feature-main">
-              <p className="home-mag__label">Journal</p>
-              <div className="home-mag__feature-main-image home-mag__feature-main-image--journal">
-                <img
-                  src={JOURNAL_FEATURE_IMAGE}
-                  alt="Wonwoo Lee, HONEY I’M HOME (2026), at Frieze Seoul"
-                  width={900}
-                  height={1125}
-                  decoding="async"
-                />
-              </div>
-              <h2 className="home-mag__feature-main-title">Whose Home Is It?</h2>
-              <p className="home-mag__feature-main-sub">Frieze Seoul 2026</p>
-              <p className="home-mag__feature-main-teaser">
-                Photography was scarce, painting was everywhere — and some of the most memorable
-                works questioned the fair itself.
-              </p>
-              <span className="home-mag__link home-mag__read">Read →</span>
-            </Link>
-
-            <div className="home-mag__feature-rail">
-              <article className="home-mag__fragment">
-                <p className="home-mag__label">Exhibitions</p>
-                <Link
-                  to={NEUE_NATIONALGALERIE_ARTICLE_PATH}
-                  className="home-mag__fragment-image"
-                >
-                  <img
-                    src={WHY_GO_IMAGE}
-                    alt="Maurizio Cattelan at Neue Nationalgalerie"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </Link>
-                <Link
-                  to={NEUE_NATIONALGALERIE_ARTICLE_PATH}
-                  className="home-mag__fragment-title-link"
-                >
-                  <h3 className="home-mag__fragment-title">
-                    Maurizio Cattelan Receives the Preis der Nationalgalerie 2026
-                  </h3>
-                </Link>
-                <p className="home-mag__fragment-sub">
-                  Italian artist Maurizio Cattelan has been awarded the Preis der Nationalgalerie 2026
-                  and will present his first major solo exhibition in Germany at the Neue
-                  Nationalgalerie during Berlin Art Week in September 2026.
-                </p>
-                <Link
-                  to={NEUE_NATIONALGALERIE_ARTICLE_PATH}
-                  className="home-mag__link home-mag__read"
-                >
-                  Read →
-                </Link>
-              </article>
-
-              <div className="home-mag__fragment-spacer home-mag__fragment-spacer--compact" aria-hidden />
-
-              <article className="home-mag__fragment">
-                <p className="home-mag__label">Journal</p>
-                <Link
-                  to={SOYOUNG_YOON_ARTICLE_PATH}
-                  className="home-mag__fragment-image home-mag__fragment-image--contain"
-                >
-                  <img src={soyoungYoonImg} alt="Soyoung Yoon" loading="lazy" decoding="async" />
-                </Link>
-                <Link to={SOYOUNG_YOON_ARTICLE_PATH} className="home-mag__fragment-title-link">
-                  <h3 className="home-mag__fragment-title">
-                    Soyoung Yoon appointed Director of the Independent Study Program
-                  </h3>
-                </Link>
-                <p className="home-mag__fragment-sub">
-                  Nearly twenty years after joining the Whitney Museum&apos;s Independent Study
-                  Program as a fellow, Soyoung Yoon returns to lead one of the most influential
-                  platforms for artists, curators, and writers in contemporary art.
-                </p>
-                <Link
-                  to={SOYOUNG_YOON_ARTICLE_PATH}
-                  className="home-mag__link home-mag__read"
-                >
-                  Read →
-                </Link>
-              </article>
-            </div>
-          </div>
-
-          <article className="home-mag__worth-seeing">
-            <p className="home-mag__label">Journal</p>
-            <div className="home-mag__worth-seeing-grid">
-              <Link
+        <StoryLink
+              to={SPIRIT_WORLD_THEGALLERY_ARTICLE_PATH}
+              kicker="Journal"
+              title="SPIRIT WORLD: THEgallery at Asia NOW Paris"
+              support="October 19–24, 2026 · Monnaie de Paris"
+              dek="Four Buddha figures on a wartime ammunition box. Gas masks incorporated into sculptures resembling hobby horses."
+              image={SPIRIT_WORLD_BOOTH_IMAGE}
+              alt="THEgallery booth with a large blue-and-red painting, two tall gas-mask sculptures on poles, a dark crate topped with small white figures, and works on the white walls"
+              width={1928}
+              height={1350}
+            />
+            <StoryLink
+              to={TAKING_TIME_TO_LISTEN_ARTICLE_PATH}
+              kicker="Exhibitions"
+              title="Taking Time to Listen"
+              support="Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin"
+              dek="In a dark room, microphones hang from the ceiling at different heights. Songs drift between them."
+              image={GUPTA_LANDING_IMAGE}
+              alt="Shilpa Gupta, Untitled (Don’t See, Don’t Hear, Don’t Speak): a pale stone bust on a column, its hands covering its eyes and mouth, Hamburger Bahnhof"
+              width={1398}
+              height={916}
+            />
+              <StoryLink
+                to={THE_MEASURE_OF_AN_ERROR_ARTICLE_PATH}
+                kicker="Exhibitions"
+                title="The Measure of an Error"
+                support="Inhwan Oh vs. Seo Young Chang: Human Error"
+                dek="If human beings are already prone to error, what else could “human error” mean?"
+                image={MEASURE_OF_AN_ERROR_LANDING_IMAGE}
+                alt="Seo Young Chang, Pollux’s Mirror, at Buk-Seoul Museum of Art"
+                width={4032}
+                height={3024}
+              />
+              <StoryLink
+                to={HELLO_90_ARTICLE_PATH}
+                kicker="Journal"
+                title={<>Hojun Song, <em>Hello 90</em></>}
+                support="Interactive video installation, 2014"
+                dek={<>A ninety-degree bow can signal respect, discipline, obedience—or something more unsettling. Hojun Song’s <em>Hello 90</em> takes a familiar collective gesture apart, one body at a time.</>}
+                image={HELLO_90_LANDING_IMAGE}
+                alt="Hojun Song, Hello 90, 2014"
+                width={4314}
+                height={1920}
+              />
+              <StoryLink
+                to={WHOSE_HOME_IS_IT_ARTICLE_PATH}
+                kicker="Journal"
+                title="Whose Home Is It?"
+                support="Frieze Seoul 2026"
+                dek="Photography was scarce, painting was everywhere — and some of the most memorable works questioned the fair itself."
+                image={JOURNAL_FEATURE_IMAGE}
+                alt="Wonwoo Lee, HONEY I’M HOME (2026), at Frieze Seoul"
+                width={728}
+                height={858}
+              />
+              <StoryLink
+                to={NEUE_NATIONALGALERIE_ARTICLE_PATH}
+                kicker="Exhibitions"
+                title="Maurizio Cattelan Receives the Preis der Nationalgalerie 2026"
+                support="Italian artist Maurizio Cattelan has been awarded the Preis der Nationalgalerie 2026 and will present his first major solo exhibition in Germany at the Neue Nationalgalerie during Berlin Art Week in September 2026."
+                image={WHY_GO_IMAGE}
+                alt="Maurizio Cattelan at Neue Nationalgalerie"
+                width={2668}
+                height={4000}
+              />
+              <StoryLink
+                to={SOYOUNG_YOON_ARTICLE_PATH}
+                kicker="Journal"
+                title="Soyoung Yoon appointed Director of the Independent Study Program"
+                support="Nearly twenty years after joining the Whitney Museum's Independent Study Program as a fellow, Soyoung Yoon returns to lead one of the most influential platforms for artists, curators, and writers in contemporary art."
+                image={soyoungYoonImg}
+                alt="Soyoung Yoon"
+                width={1536}
+                height={1024}
+              />
+              <StoryLink
                 to={AESF_DIGITAL_SAFARI_ARTICLE_PATH}
-                className="home-mag__worth-seeing-image"
-              >
-                <img src={aesfYuranja} alt="" loading="lazy" decoding="async" />
-              </Link>
-              <div className="home-mag__worth-seeing-copy">
-                <Link
-                  to={AESF_DIGITAL_SAFARI_ARTICLE_PATH}
-                  className="home-mag__fragment-title-link"
-                >
-                  <h3 className="home-mag__worth-seeing-title">
-                    Auditorium Santa Margherita — Emanuele Severino
-                  </h3>
-                </Link>
-                <p className="home-mag__worth-seeing-sub">
-                  {`AES+F:\nDigital Safari —\nFables of the Jungle`}
-                </p>
-                <Link
-                  to={AESF_DIGITAL_SAFARI_ARTICLE_PATH}
-                  className="home-mag__link home-mag__read"
-                >
-                  Read →
-                </Link>
-              </div>
-            </div>
-          </article>
-        </div>
+                kicker="Journal"
+                title="Auditorium Santa Margherita — Emanuele Severino"
+                support={"AES+F:\nDigital Safari —\nFables of the Jungle"}
+                image={aesfYuranja}
+                alt=""
+                width={742}
+                height={932}
+              />
       </section>
 
-      {/* Section 3 — Journal */}
-      <section className="home-mag__section home-mag__journal">
-        <div className="home-mag__wrap">
-          <div className="home-mag__journal-grid">
-            <aside>
-              <h3 className="home-mag__rail-heading">Journal</h3>
-              <div className="home-mag__rail-list">
-                {editorialRail.map((item) =>
-                  item.fullCard ? (
-                    <Link
-                      key={item.title}
-                      to={item.href}
-                      className="home-mag__rail-item home-mag__rail-item--link"
-                    >
-                      <p className="home-mag__label">{item.label}</p>
-                      <h4 className="home-mag__rail-item-title">{item.title}</h4>
-                      <p className="home-mag__rail-item-text">{item.text}</p>
-                      <span
-                        className="home-mag__link"
-                        style={{ marginTop: '0.75rem', display: 'inline-block' }}
-                      >
-                        Read →
-                      </span>
-                    </Link>
-                  ) : (
-                    <article key={item.title} className="home-mag__rail-item">
-                      <p className="home-mag__label">{item.label}</p>
-                      <h3 className="home-mag__rail-item-title">{item.title}</h3>
-                      <p className="home-mag__rail-item-text">{item.text}</p>
-                      <Link
-                        to={item.href}
-                        className="home-mag__link"
-                        style={{ marginTop: '0.75rem', display: 'inline-block' }}
-                      >
-                        Read →
-                      </Link>
-                    </article>
-                  ),
-                )}
-              </div>
-            </aside>
-
-            <div>
-              <p className="home-mag__label">Editor&apos;s note</p>
-              <h2 className="home-mag__journal-main-title">
-                How we choose 
-                <br />
-                what makes the list
-              </h2>
-              <p className="home-mag__journal-main-text">
-                Our editors visit anonymously. We pay attention not only to individual exhibitions
-                but also to curatorial vision, quality of presentation, public programs,
-                accessibility, and the broader setting that make a place worth seeking out.
-              </p>
-              <Link to="/about#editorial" className="home-mag__link" style={{ marginTop: '2rem', display: 'inline-block' }}>
-                Read the guide →
-              </Link>
-            </div>
+      <section className="home-mag__section home-notes" aria-label="From the editors">
+        <div className="home-mag__wrap home-notes__grid">
+          <Link to={THOMAS_ELLER_PAGE_PATH} className="home-note">
+            <p className="home-kicker">Conversation</p>
+            <h2 className="home-note__title">Thomas Eller on Venice</h2>
+            <p className="home-note__text">
+              Co-curator of the Mongolian Pavilion at the 2026 Biennale on curating across continents.
+            </p>
+            <span className="home-note__more">Read →</span>
+          </Link>
+          <Link to="/exhibitions" className="home-note">
+            <p className="home-kicker">This month</p>
+            <h2 className="home-note__title">What to see this month</h2>
+            <p className="home-note__text">
+              Exhibitions closing soon, late openings, and rooms our editors would revisit.
+            </p>
+            <span className="home-note__more">Read →</span>
+          </Link>
+          <div className="home-note">
+            <p className="home-kicker">Editor&apos;s note</p>
+            <h2 className="home-note__title">
+              How we choose
+              <br />
+              what makes the list
+            </h2>
+            <p className="home-note__text">
+              Our editors visit anonymously. We pay attention not only to individual exhibitions
+              but also to curatorial vision, quality of presentation, public programs,
+              accessibility, and the broader setting that make a place worth seeking out.
+            </p>
+            <Link to="/about#editorial" className="home-note__more">
+              Read the guide →
+            </Link>
           </div>
         </div>
       </section>

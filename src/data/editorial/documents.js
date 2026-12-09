@@ -488,6 +488,8 @@ export const JOURNAL_ARTICLE_PATHS = [
 
 /** Articles listed on /exhibitions, in display order. Each needs `exhibition` metadata. */
 export const EXHIBITION_ARTICLE_PATHS = [
+  ANGELS_AND_MARA_PATH,
+  SACRED_MOUNTAIN_PATH,
   '/journal/when-sunday-museum-leaves-the-screen',
   '/journal/taking-time-to-listen',
   '/journal/the-measure-of-an-error',
