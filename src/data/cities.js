@@ -116,7 +116,21 @@ export const featuredCities = [
     imageCreditPhoto: 'Photo by Ashley Penney on Unsplash',
     address: 'Guide focus · Chelsea galleries',
   },
-  
+  {
+    slug: 'tokyo',
+    name: 'Tokyo',
+    district: 'Roppongi & Omotesando',
+    blurb: 'Architect-led museums and intimate project spaces.',
+    intro:
+      'Tokyo rewards patience: buildings that read as sculpture, exhibitions installed with forensic care, and neighborhoods where a wrong turn still lands you in front of something thoughtful.',
+    whyItMatters:
+      'Japanese institutions often lead with architecture and material craft before the wall text speaks. For visitors, that discipline produces some of the clearest viewing conditions in the world.',
+    image: nationalArtCenterTokyo,
+    imageAlt:
+      'Interior of the National Art Center, Tokyo: a curved glass wall and a concrete shell above a dark wood floor, with a few visitors',
+    imageCreditTitle: 'The National Art Center, Tokyo',
+    address: 'Guide focus · Roppongi Art Triangle',
+  },
   {
     slug: 'london',
     name: 'London',
@@ -130,6 +144,20 @@ export const featuredCities = [
     imageCreditTitle: 'Tate Modern London',
     imageCreditPhoto: 'Photo by Leander from Pexels',
     address: 'Guide focus · Mayfair',
+  },
+  {
+    slug: 'mexico-city',
+    name: 'Mexico City',
+    district: 'Polanco & Roma',
+    blurb: 'Museums, foundations, and courtyard galleries with long seasons.',
+    intro:
+      'Mexico City stretches exhibitions across seasons that feel human: courtyards, high altitude light, and foundations that treat locality as method rather than decoration.',
+    whyItMatters:
+      'The dialogue between Mesoamerican depth and international contemporary is written into the architecture here. For readers who want warmth without noise, the capital rewards slow return visits.',
+    image: museoSoumayaMexicoCity,
+    imageAlt:
+      'A dark concrete corridor with two vertical strips of light, opening onto a planted courtyard',
+    address: 'Guide focus · Polanco',
   },
   {
     slug: 'taipei',

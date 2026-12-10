@@ -172,3 +172,22 @@ a:has(img):focus-visible h3 {
     font-size: calc(1.875rem * 1.1);
   }
 }
+
+/*
+  Ease the 10% type change in and out.
+  Later stylesheets set transition on color or opacity alone, so this
+  has to win and still include those properties.
+*/
+:is(a, button),
+:is(a, button) :is(h1, h2, h3, h4, p, span) {
+  transition-property: font-size, color, background-color, border-color, opacity, transform !important;
+  transition-duration: 0.45s !important;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(a, button),
+  :is(a, button) :is(h1, h2, h3, h4, p, span) {
+    transition: none !important;
+  }
+}
