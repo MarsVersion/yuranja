@@ -159,7 +159,6 @@ export const takingTimeToListenDocument = {
   label: 'Journal',
   title: 'Taking Time to Listen',
   subtitle: 'Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin',
-  author: 'Jung Me Chai',
   description:
     'In a dark room, microphones hang from the ceiling at different heights. A review of Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin.',
   teaser:

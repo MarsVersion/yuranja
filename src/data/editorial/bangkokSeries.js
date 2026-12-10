@@ -590,7 +590,7 @@ export const angelsAndMaraDocument = {
       "alt": "Two figures stand under a sheet of falling water against a black ground",
       "width": 966,
       "height": 1760,
-      "caption": "Bill Viola, Incarnation, 2008, Bangkok Art and Culture Centre (BACC), Photo: Yuranja."
+      "caption": "Bill Viola, Incarnation, 2008, Bangkok Art and Culture Centre (BACC), photo: Yuranja."
     },
     {
       "type": "h2",
@@ -1162,7 +1162,7 @@ export const sacredMountainDocument = {
   "figure": {
     "src": "/images/journal/bangkok/BK%20VER%20Lee3.png",
     "alt": "A black-and-white film still of three hooded figures on a dark ledge beside a waterfall",
-    "caption": "Jinjoon Lee, The Sacred Mountain, 2026, Gallery VER, Bangkok, photo: Yuranja."
+    "caption": "Jinjoon Lee, The Sacred Mountain, 2026, Gallery VER, photo: Yuranja."
   },
   "exhibition": {
     "category": "Review",
@@ -1394,7 +1394,7 @@ export const sacredMountainDocument = {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20VER%20Lee2.png",
       "alt": "Two brightly colored, fragmented landscape paintings hung side by side",
-      "caption": "Jinjoon Lee, On Some Faraway Shore No. 10 and No. 20, 2026, Gallery VER, Bangkok, photo: Yuranja."
+      "caption": "Jinjoon Lee, On Some Faraway Shore No. 10 and No. 20, 2026, Gallery VER, photo: Yuranja."
     },
     {
       "type": "p",
@@ -1494,7 +1494,7 @@ export const sacredMountainDocument = {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20VER%20Lee1.png",
       "alt": "A screen of tangled, brightly colored lines",
-      "caption": "Jinjoon Lee, Mnemosyne Series, 2026, Gallery VER, Bangkok, photo: Yuranja."
+      "caption": "Jinjoon Lee, Mnemosyne Series, 2026, Gallery VER, photo: Yuranja."
     },
     {
       "type": "p",

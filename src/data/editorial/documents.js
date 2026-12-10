@@ -280,7 +280,7 @@ export const editorialDocuments = [
     about: ['AES+F', 'Digital Safari: Fables of the Jungle'],
     figure: {
       alt: 'AES+F, Digital Safari: Fables of the Jungle',
-      caption: 'AES+F, Digital Safari: Fables of the Jungle, 2025, Venice, photo: Yuranja.',
+      caption: 'AES+F, Digital Safari: Fables of the Jungle, 2025, Venice, photo: AES+F.',
     },
     backLink: { to: '/', label: '← Back to home' },
     blocks: aesfBlocks,
@@ -477,7 +477,6 @@ export const JOURNAL_ARTICLE_PATHS = [
   ANOTHER_BIENNALE_PATH,
   ANGELS_AND_MARA_PATH,
   BANGKOK_JEWELS_PATH,
-  SACRED_MOUNTAIN_PATH,
   '/journal/spirit-world-thegallery-asia-now-paris',
   '/journal/hello-90',
   '/journal/whose-home-is-it',

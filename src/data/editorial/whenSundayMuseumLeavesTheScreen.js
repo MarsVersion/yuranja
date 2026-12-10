@@ -137,7 +137,6 @@ export const whenSundayMuseumLeavesTheScreenDocument = {
   label: 'Journal',
   title: 'When Sunday Museum Leaves the Screen',
   subtitle: 'NHK Sunday Museum 50th Anniversary Exhibition',
-  author: 'Jung Me Chai',
   description:
     'A review of the NHK Sunday Museum 50th Anniversary Exhibition at Nakanoshima Museum of Art, Osaka, 10 October–20 December 2026.',
   teaser:

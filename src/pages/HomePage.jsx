@@ -82,7 +82,7 @@ export function HomePage() {
             </p>
             <p className="home-story__city">Osaka</p>
             <p className="home-story__caption">
-              NHK Sunday Museum 50th Anniversary Exhibition, Nakanoshima Museum of Art, Photo: Yuranja.
+              NHK Sunday Museum 50th Anniversary Exhibition, Nakanoshima Museum of Art, photo: Yuranja.
             </p>
           </div>
         </Link>
@@ -176,9 +176,15 @@ export function HomePage() {
                 to={AESF_DIGITAL_SAFARI_ARTICLE_PATH}
                 kicker="Journal"
                 title="Auditorium Santa Margherita — Emanuele Severino"
-                support={"AES+F:\nDigital Safari —\nFables of the Jungle"}
+                support={
+                  <>
+                    AES+F:
+                    <br />
+                    <span className="home-story__nowrap">Digital Safari: Fables of the Jungle</span>
+                  </>
+                }
                 city="Venice"
-                caption="AES+F, Digital Safari: Fables of the Jungle, 2025, photo: Yuranja."
+                caption="AES+F, Digital Safari: Fables of the Jungle, 2025, photo: AES+F."
                 image={aesfYuranja}
                 alt=""
                 width={742}

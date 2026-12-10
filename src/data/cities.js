@@ -34,7 +34,7 @@ export const featuredCities = [
     image: osakaEbisubashi,
     imageAlt: 'Three people in cosplay pose in front of illuminated signs in Osaka.',
     imageCreditTitle: 'Osaka',
-    imageCreditPhoto: 'Photo: Yuranja.',
+    imageCreditPhoto: 'photo: Yuranja.',
   },
   {
     slug: 'seoul',

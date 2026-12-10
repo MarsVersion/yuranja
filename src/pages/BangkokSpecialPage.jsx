@@ -49,6 +49,9 @@ function HomeBanner() {
         <Link to={BANGKOK_SPECIAL_PATH} className="bangkok-banner__explore">
           Explore the four essays
         </Link>
+        <p className="bangkok-banner__caption">
+          Jinjoon Lee, The Sacred Mountain, 2026, Gallery VER, photo: Yuranja.
+        </p>
       </div>
     </article>
   )
@@ -97,7 +100,7 @@ export function BangkokSpecialPage({ variant = 'page' }) {
           <span>Sylvie Selig, Little Red Riding Hood, 2018, BACC</span>
           <span>Dib Bangkok</span>
           <span>Jinjoon Lee, Mnemosyne Series, 2026, Gallery VER</span>
-          <span>Photo: Yuranja.</span>
+          <span>photo: Yuranja.</span>
         </figcaption>
       </figure>
 
