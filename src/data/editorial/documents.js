@@ -280,7 +280,7 @@ export const editorialDocuments = [
     about: ['AES+F', 'Digital Safari: Fables of the Jungle'],
     figure: {
       alt: 'AES+F, Digital Safari: Fables of the Jungle',
-      caption: '© AES+F',
+      caption: 'AES+F, Digital Safari: Fables of the Jungle, 2025, Venice, photo: Yuranja.',
     },
     backLink: { to: '/', label: '← Back to home' },
     blocks: aesfBlocks,
@@ -303,8 +303,7 @@ export const editorialDocuments = [
     },
     figure: {
       alt: 'Maurizio Cattelan sitting on the roof of the Neue Nationalgalerie, Berlin',
-      caption: 'Maurizio Cattelan, Neue Nationalgalerie, Berlin, © Peter Rigaud, 2025.',
-      credit: 'Image provided by Neue Nationalgalerie.',
+      caption: 'Maurizio Cattelan, Neue Nationalgalerie, 2025, Berlin, photo: Peter Rigaud.',
     },
     backLink: { to: '/', label: '← Back to home' },
     blocks: cattelanBlocks,

@@ -249,8 +249,10 @@
   transform: translate(0.2rem, -0.2rem);
 }
 
-.exhibitions-index__row:hover .exhibitions-index__row-title {
-  opacity: 0.92;
+.exhibitions-index__row:hover .exhibitions-index__row-title,
+.exhibitions-index__row:focus-visible .exhibitions-index__row-title {
+  font-size: calc(clamp(1.75rem, 3vw, 2.25rem) * 1.1);
+  opacity: 1;
 }
 
 @media (min-width: 768px) {

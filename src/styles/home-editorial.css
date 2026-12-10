@@ -285,17 +285,11 @@
 .bangkok-banner__title a {
   color: inherit;
   text-decoration: none;
-  transition: font-size 0.2s ease;
 }
 
-.bangkok-banner__title a:hover {
-  font-size: calc(clamp(3.15rem, 4.7vw, 6.35rem) * 1.15);
-  text-decoration: none;
-}
-
+.bangkok-banner__title a:hover,
 .bangkok-banner__title a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 0.08em;
+  font-size: calc(clamp(3.15rem, 4.7vw, 6.35rem) * 1.1);
 }
 
 .bangkok-banner__support {
@@ -318,16 +312,11 @@
   line-height: 1.35;
   text-decoration: none;
   text-transform: uppercase;
-  transition: font-size 0.2s ease;
 }
 
-.bangkok-banner__explore:hover {
-  font-size: calc(1.0625rem * 1.15);
-  text-decoration: none;
-}
-
-.bangkok-banner__title a:focus-visible {
-  text-decoration-thickness: 2px;
+.bangkok-banner a.bangkok-banner__explore:hover,
+.bangkok-banner a.bangkok-banner__explore:focus-visible {
+  font-size: calc(1.0625rem * 1.1);
 }
 
 .bangkok-banner__explore:focus-visible,
@@ -369,8 +358,9 @@
     line-height: 0.88;
   }
 
-  .bangkok-banner__title a:hover {
-    font-size: calc(clamp(2.15rem, 9.5vw, 2.75rem) * 1.15);
+  .bangkok-banner__title a:hover,
+  .bangkok-banner__title a:focus-visible {
+    font-size: calc(clamp(2.15rem, 9.5vw, 2.75rem) * 1.1);
   }
 
   .bangkok-banner__support {
@@ -1054,6 +1044,11 @@
   z-index: 1;
 }
 
+.home-mag a.home-mag__city-note-link:hover,
+.home-mag a.home-mag__city-note-link:focus-visible {
+  font-size: calc(clamp(3.8rem, 7vw, 8rem) * 1.1);
+}
+
 .home-mag__city-note-link {
   color: inherit;
   display: block;
@@ -1298,9 +1293,33 @@
 }
 
 .home-lead:hover .home-lead__title,
-.home-story:hover .home-story__title,
-.home-note:hover .home-note__title {
-  text-decoration: none;
+.home-lead:focus-visible .home-lead__title {
+  font-size: calc(clamp(2rem, 3.1vw, 3.35rem) * 1.1);
+}
+
+.home-note:hover .home-note__title,
+.home-note:focus-visible .home-note__title {
+  font-size: calc(clamp(1.7rem, 2vw, 2.2rem) * 1.1);
+}
+
+.home-lead:hover .home-story__support,
+.home-lead:hover .home-story__dek,
+.home-split:hover .home-story__support,
+.home-split:hover .home-story__dek,
+.home-note:hover .home-note__text,
+.home-lead:focus-visible .home-story__support,
+.home-lead:focus-visible .home-story__dek,
+.home-split:focus-visible .home-story__support,
+.home-split:focus-visible .home-story__dek,
+.home-note:focus-visible .home-note__text {
+  font-size: calc(1rem * 1.1);
+}
+
+.home-lead:hover .home-story__caption,
+.home-split:hover .home-story__caption,
+.home-lead:focus-visible .home-story__caption,
+.home-split:focus-visible .home-story__caption {
+  font-size: calc(0.95rem * 1.1);
 }
 
 .home-lead__title {
@@ -1310,7 +1329,8 @@
 }
 
 .home-lead .home-story__support,
-.home-lead .home-story__dek {
+.home-lead .home-story__dek,
+.home-lead .home-story__caption {
   color: #f6f1ea;
 }
 
@@ -1354,8 +1374,9 @@
   text-decoration: none;
 }
 
-.home-split:hover .home-split__title {
-  text-decoration: none;
+.home-split:hover .home-split__title,
+.home-split:focus-visible .home-split__title {
+  font-size: calc(clamp(1.85rem, 2.4vw, 2.65rem) * 1.1);
 }
 
 .home-split .home-story__support,
@@ -1413,6 +1434,15 @@
 
 .home-story__dek {
   max-width: 38rem;
+}
+
+.home-story__caption {
+  margin: 1.05rem 0 0;
+  font-family: var(--mag-sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
 }
 
 .home-pair {
@@ -1498,13 +1528,7 @@
   font-weight: 600;
   letter-spacing: 0.04em;
   line-height: 1.4;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.28em;
-}
-
-.home-note__more:hover {
-  text-decoration-thickness: 2px;
+  text-decoration: none;
 }
 
 @media (min-width: 760px) {
@@ -1535,6 +1559,11 @@
     max-width: 12ch;
   }
 
+  .home-lead:hover .home-lead__title,
+  .home-lead:focus-visible .home-lead__title {
+    font-size: calc(clamp(2.05rem, 9vw, 2.6rem) * 1.1);
+  }
+
   .home-split {
     grid-template-columns: 1fr;
     min-height: 0;
@@ -1552,6 +1581,11 @@
 
   .home-split__title {
     font-size: clamp(1.85rem, 8vw, 2.35rem);
+  }
+
+  .home-split:hover .home-split__title,
+  .home-split:focus-visible .home-split__title {
+    font-size: calc(clamp(1.85rem, 8vw, 2.35rem) * 1.1);
   }
 
   .home-more .home-story__figure img {

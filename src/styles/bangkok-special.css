@@ -110,8 +110,7 @@
 
 .bangkok-special__title-link:hover .bangkok-special__line,
 .bangkok-special__title-link:focus-visible .bangkok-special__line {
-  text-decoration: underline;
-  text-underline-offset: 0.08em;
+  text-decoration: none;
 }
 
 .bangkok-special--home .bangkok-special__copy-body {
@@ -128,15 +127,8 @@
   letter-spacing: 0.08em;
   line-height: 1.35;
   margin-top: 2.15rem;
-  text-decoration: underline;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.28em;
+  text-decoration: none;
   text-transform: uppercase;
-}
-
-.bangkok-special__explore:hover,
-.bangkok-special__explore:focus-visible {
-  text-decoration-thickness: 2px;
 }
 
 .bangkok-special__title-link:focus-visible,
@@ -169,11 +161,31 @@
   width: 100%;
 }
 
+.bangkok-special__strip {
+  margin: 0;
+  padding-inline: var(--special-gutter);
+}
+
 .bangkok-special__frames {
   display: grid;
   gap: 0;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding-inline: var(--special-gutter);
+}
+
+.bangkok-special__credit {
+  color: color-mix(in srgb, var(--special-ink) 58%, transparent);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--special-sans);
+  font-size: 0.72rem;
+  font-weight: 450;
+  gap: 0.12rem;
+  line-height: 1.35;
+  margin: 0.7rem 0 0;
+}
+
+.bangkok-special__credit span:last-child {
+  margin-top: 0.28rem;
 }
 
 .bangkok-special__frame {
@@ -297,19 +309,23 @@
 .bangkok-special__lead-title,
 .bangkok-special__row-title {
   text-decoration: none;
-  transition: font-size 0.2s ease;
 }
 
 .bangkok-special__lead:hover .bangkok-special__lead-title,
 .bangkok-special__lead:focus-visible .bangkok-special__lead-title {
-  font-size: calc(clamp(2.35rem, 3.15vw, 3.55rem) * 1.2);
-  text-decoration: none;
+  font-size: calc(clamp(2.35rem, 3.15vw, 3.55rem) * 1.1);
 }
 
 .bangkok-special__row:hover .bangkok-special__row-title,
 .bangkok-special__row:focus-visible .bangkok-special__row-title {
-  font-size: calc(clamp(1.35rem, 0.6vw + 1.1rem, 1.72rem) * 1.2);
-  text-decoration: none;
+  font-size: calc(clamp(1.35rem, 0.6vw + 1.1rem, 1.72rem) * 1.1);
+}
+
+.bangkok-special__lead:hover .bangkok-special__lead-sub,
+.bangkok-special__row:hover .bangkok-special__row-sub,
+.bangkok-special__lead:focus-visible .bangkok-special__lead-sub,
+.bangkok-special__row:focus-visible .bangkok-special__row-sub {
+  font-size: calc(clamp(1.15rem, 0.4vw + 1.05rem, 1.4rem) * 1.1);
 }
 
 .bangkok-special__lead:focus-visible,
@@ -331,7 +347,7 @@
     padding-top: 0.85rem;
   }
 
-  .bangkok-special__frames {
+  .bangkok-special__strip {
     padding-inline: max(var(--special-gutter), calc((100vw - 1440px) / 2 + var(--special-gutter)));
   }
 
@@ -354,7 +370,7 @@
 
   .bangkok-special__row:hover .bangkok-special__row-title,
   .bangkok-special__row:focus-visible .bangkok-special__row-title {
-    font-size: calc(1.72rem * 1.2);
+    font-size: calc(1.72rem * 1.1);
   }
 
   .bangkok-special__row {

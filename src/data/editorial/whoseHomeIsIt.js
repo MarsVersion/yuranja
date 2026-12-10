@@ -224,9 +224,8 @@ export const whoseHomeIsItBlocks = [
     captionParts: [
       { text: 'Wonwoo Lee, ' },
       { em: 'HONEY I’M HOME' },
-      { text: ' (2026), PKM Gallery' },
+      { text: ', 2026, Seoul, photo: Yuranja.' },
     ],
-    credit: '© Yuranja',
   },
   {
     type: 'p',
@@ -250,7 +249,7 @@ export const whoseHomeIsItDocument = {
   figure: {
     src: '/images/journal/frieze26.png',
     alt: 'Installation view related to Whose Home Is It? at Frieze Seoul 2026',
-    caption: '© Yuranja',
+    caption: 'Installation view, Frieze Seoul, 2026, Seoul, photo: Yuranja.',
   },
   backLink: { to: '/', label: '← Back to home' },
   blocks: whoseHomeIsItBlocks,

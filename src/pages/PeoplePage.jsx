@@ -4,7 +4,7 @@ import { getEditorialByPath } from '../data/editorial/documents.js'
 
 export const PEOPLE_PATH = '/people'
 
-const linkClass = 'page-link underline underline-offset-4 transition-opacity hover:opacity-75'
+const linkClass = 'page-link transition-opacity hover:opacity-75'
 
 export function PeoplePage() {
   const document = getEditorialByPath(PEOPLE_PATH)

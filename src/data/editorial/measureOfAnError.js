@@ -35,9 +35,8 @@ const measureOfAnErrorBlocks = [
     captionParts: [
       { text: 'Inhwan Oh, ' },
       { em: 'Blind Spot Drawing' },
-      { text: '.' },
+      { text: ', Seoul, photo: Yuranja.' },
     ],
-    credit: 'Photo: Yuranja.',
   },
   {
     type: 'p',
@@ -56,9 +55,8 @@ const measureOfAnErrorBlocks = [
     captionParts: [
       { text: 'Seo Young Chang, ' },
       { em: 'Pollux’s Mirror' },
-      { text: '.' },
+      { text: ', Seoul, photo: Yuranja.' },
     ],
-    credit: 'Photo: Yuranja.',
   },
   {
     type: 'p',

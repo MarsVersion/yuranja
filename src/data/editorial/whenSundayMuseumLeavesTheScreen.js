@@ -73,9 +73,8 @@ const whenSundayMuseumLeavesTheScreenBlocks = [
     captionParts: [
       { text: 'Ishida Tetsuya, ' },
       { em: 'A Man Who has Lost the Ability to Fly' },
-      { text: ', 1996, Shizuoka Prefectural Museum of Art.' },
+      { text: ', 1996, Osaka, photo: Yuranja.' },
     ],
-    credit: 'Photo: Yuranja.',
   },
   {
     type: 'p',
@@ -100,9 +99,8 @@ const whenSundayMuseumLeavesTheScreenBlocks = [
     captionParts: [
       { text: 'Konoike Tomoko, ' },
       { em: 'Drop Curtain of Cowhide' },
-      { text: ', 2015, Takahashi Ryutaro Collection.' },
+      { text: ', 2015, Osaka, photo: Yuranja.' },
     ],
-    credit: 'Photo: Yuranja.',
   },
   {
     type: 'p',

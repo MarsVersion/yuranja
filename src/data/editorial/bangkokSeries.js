@@ -113,7 +113,8 @@ export const anotherBiennaleDocument = {
   "socialImage": "/images/journal/bangkok/BK%20landing%20top.png",
   "figure": {
     "src": "/images/journal/bangkok/BK%20landing%20top.png",
-    "alt": "A dog sits in a pool of light on a wooden floor, looking upward in a dark room"
+    "alt": "A dog sits in a pool of light on a wooden floor, looking upward in a dark room",
+    "caption": "Piero Golia, The Dog and the Drop, Bangkok Art and Culture Centre, Bangkok, photo: Yuranja."
   },
   "nextLink": {
     "to": "/journal/bangkok-art-biennale-angels-and-mara",
@@ -311,7 +312,8 @@ export const angelsAndMaraDocument = {
   "socialImage": "/images/journal/bangkok/BK%20BAB%20AESF.png",
   "figure": {
     "src": "/images/journal/bangkok/BK%20BAB%20AESF.png",
-    "alt": "Masked, costumed figures, including animal hybrids, stand in a dense green jungle"
+    "alt": "Masked, costumed figures, including animal hybrids, stand in a dense green jungle",
+    "caption": "AES+F, Digital Safari: Fables of the Jungle, 2025, One Bangkok, photo: Yuranja."
   },
   "journalImage": {
     "src": "/images/journal/bangkok/BK%20landing1.png",
@@ -464,7 +466,8 @@ export const angelsAndMaraDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20BAB%20The%20Dog%20and%20the%20Drop.png",
-      "alt": "A life-sized mechanical dog sits in a pool of light in the corner of a dark room"
+      "alt": "A life-sized mechanical dog sits in a pool of light in the corner of a dark room",
+      "caption": "Piero Golia, The Dog and the Drop, Bangkok Art and Culture Centre, Bangkok, photo: Yuranja."
     },
     {
       "type": "h3",
@@ -527,7 +530,8 @@ export const angelsAndMaraDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20BAB%20Sylvie%20Selig.png",
-      "alt": "An embroidered figure with a gun to their head, a bird in the hair, and a crow, rat, and pig below"
+      "alt": "An embroidered figure with a gun to their head, a bird in the hair, and a crow, rat, and pig below",
+      "caption": "Sylvie Selig, Little Red Riding Hood, Bangkok Art and Culture Centre, Bangkok, photo: Yuranja."
     },
     {
       "type": "h3",
@@ -579,6 +583,14 @@ export const angelsAndMaraDocument = {
     {
       "type": "p",
       "text": "There is no need to introduce angels or Māra into Selig's world. Both seem to have been there all along."
+    },
+    {
+      "type": "figure",
+      "src": "/images/journal/bangkok/BK%20BAB%20BillV.png",
+      "alt": "Two figures stand under a sheet of falling water against a black ground",
+      "width": 966,
+      "height": 1760,
+      "caption": "Bill Viola, Incarnation, 2008, Bangkok Art and Culture Centre (BACC), Photo: Yuranja."
     },
     {
       "type": "h2",
@@ -697,6 +709,11 @@ export const angelsAndMaraDocument = {
     {
       "type": "p",
       "text": "The path to enlightenment may well be long and arduous. The path to an artwork need not be."
+    },
+    {
+      "type": "externalLink",
+      "href": "https://www.bkkartbiennale.com/",
+      "label": "Bangkok Art Biennale – Angels & Mara"
     }
   ]
 }
@@ -718,7 +735,8 @@ export const bangkokJewelsDocument = {
   "socialImage": "/images/journal/bangkok/BK%20dip%20out.png",
   "figure": {
     "src": "/images/journal/bangkok/BK%20dip%20out.png",
-    "alt": "A long planted façade with a wide abstract painting, solar panels, and sculptures in the plaza"
+    "alt": "A long planted façade with a wide abstract painting, solar panels, and sculptures in the plaza",
+    "caption": "Dib Bangkok, Bangkok, photo: Yuranja."
   },
   "nextLink": {
     "to": "/journal/jinjoon-lee-the-sacred-mountain",
@@ -744,7 +762,8 @@ export const bangkokJewelsDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20KH%20Colour.png",
-      "alt": "An unfinished concrete interior looking through black-framed glass onto an open industrial hall"
+      "alt": "An unfinished concrete interior looking through black-framed glass onto an open industrial hall",
+      "caption": "Bangkok Kunsthalle, Bangkok, photo: Yuranja."
     },
     {
       "type": "p",
@@ -1052,7 +1071,8 @@ export const bangkokJewelsDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20dip%20turell.jpeg",
-      "alt": "A long stair rises to a door in a cylindrical structure against a cloudy sky"
+      "alt": "A long stair rises to a door in a cylindrical structure against a cloudy sky",
+      "caption": "James Turrell, Straight Up, Dib Bangkok, Bangkok, photo: Yuranja."
     },
     {
       "type": "p",
@@ -1105,6 +1125,21 @@ export const bangkokJewelsDocument = {
     {
       "type": "p",
       "text": "I see no particular reason to wait for the next one before coming back."
+    },
+    {
+      "type": "externalLink",
+      "href": "https://khaoyaiart.org/",
+      "label": "Bangkok Kunsthalle"
+    },
+    {
+      "type": "externalLink",
+      "href": "https://dibbangkok.org/",
+      "label": "Dib Bangkok"
+    },
+    {
+      "type": "externalLink",
+      "href": "https://www.jimthompsonartcenter.org/",
+      "label": "The Jim Thompson Art Center"
     }
   ]
 }
@@ -1126,7 +1161,8 @@ export const sacredMountainDocument = {
   "socialImage": "/images/journal/bangkok/BK%20VER%20Lee3.png",
   "figure": {
     "src": "/images/journal/bangkok/BK%20VER%20Lee3.png",
-    "alt": "A black-and-white film still of three hooded figures on a dark ledge beside a waterfall"
+    "alt": "A black-and-white film still of three hooded figures on a dark ledge beside a waterfall",
+    "caption": "Jinjoon Lee, The Sacred Mountain, 2026, Gallery VER, Bangkok, photo: Yuranja."
   },
   "exhibition": {
     "category": "Review",
@@ -1357,7 +1393,8 @@ export const sacredMountainDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20VER%20Lee2.png",
-      "alt": "Two brightly colored, fragmented landscape paintings hung side by side"
+      "alt": "Two brightly colored, fragmented landscape paintings hung side by side",
+      "caption": "Jinjoon Lee, On Some Faraway Shore No. 10 and No. 20, 2026, Gallery VER, Bangkok, photo: Yuranja."
     },
     {
       "type": "p",
@@ -1456,7 +1493,8 @@ export const sacredMountainDocument = {
     {
       "type": "figure",
       "src": "/images/journal/bangkok/BK%20VER%20Lee1.png",
-      "alt": "A screen of tangled, brightly colored lines"
+      "alt": "A screen of tangled, brightly colored lines",
+      "caption": "Jinjoon Lee, Mnemosyne Series, 2026, Gallery VER, Bangkok, photo: Yuranja."
     },
     {
       "type": "p",
@@ -1601,6 +1639,16 @@ export const sacredMountainDocument = {
     {
       "type": "p",
       "text": "What makes that mountain sacred remains, for the time being, a question for us."
+    },
+    {
+      "type": "externalLink",
+      "href": "https://galleryver.com/",
+      "label": "Gallery VER"
+    },
+    {
+      "type": "externalLink",
+      "href": "https://jinjoonlee.com/",
+      "label": "Jinjoon Lee Studio"
     }
   ]
 }

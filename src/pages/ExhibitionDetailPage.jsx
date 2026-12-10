@@ -91,7 +91,7 @@ export function ExhibitionDetailPage() {
                   href={admission.ticketUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="exhibition-detail__link underline"
+                  className="exhibition-detail__link"
                 >
                   View current tickets ↗
                 </a>
@@ -104,7 +104,7 @@ export function ExhibitionDetailPage() {
                 href={website}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="exhibition-detail__link underline"
+                className="exhibition-detail__link"
               >
                 {website.replace(/^https?:\/\/(www\.)?/, '')}
               </a>
@@ -128,7 +128,7 @@ export function ExhibitionDetailPage() {
 
         {essayPath ? (
           <p className="mt-10 font-serif text-2xl leading-snug md:text-3xl">
-            <Link to={essayPath} className="exhibition-detail__link underline underline-offset-4">
+            <Link to={essayPath} className="exhibition-detail__link">
               {essayLabel || 'Read the Journal essay'}
             </Link>
           </p>

@@ -94,7 +94,7 @@ const spiritWorldBlocks = [
     captionParts: [
       { text: 'Nomin Bold, ' },
       { em: 'Oron series 6' },
-      { text: ', 2023. Gas mask and mixed media installation, 20 × 60 × 20 cm.' },
+      { text: ', 2023, Paris, photo: Yuranja.' },
     ],
   },
   {
@@ -117,7 +117,7 @@ const spiritWorldBlocks = [
       { text: 'Gerelkhuu Ganbold, ' },
       { em: 'Interference' },
       {
-        text: ', 2020. Acrylic on canvas, 150 × 640 cm overall; four panels, each 150 × 160 cm.',
+        text: ', 2020, Paris, photo: Yuranja.',
       },
     ],
   },
@@ -140,7 +140,7 @@ const spiritWorldBlocks = [
     captionParts: [
       { text: 'Baatarzorig Batjargal, ' },
       { em: 'Mantra' },
-      { text: ', 2024. Paraffin and Second World War ammunition box, 140 × 70 × 40 cm.' },
+      { text: ', 2024, Paris, photo: Yuranja.' },
     ],
   },
   {
@@ -172,7 +172,7 @@ const spiritWorldBlocks = [
     captionParts: [
       { text: 'Shijirbaatar Jambalsuren, ' },
       { em: 'Urbanization series' },
-      { text: ', 2024. Mixed media on wood, 45 × 40 cm.' },
+      { text: ', 2024, Paris, photo: Yuranja.' },
     ],
   },
   { type: 'h2', text: 'Tradition in the present tense' },
@@ -261,7 +261,7 @@ export const spiritWorldThegalleryDocument = {
     width: 1928,
     height: 1350,
     alt: 'THEgallery booth with a large blue-and-red painting, two tall gas-mask sculptures on poles, a dark crate topped with small white figures, and works on the white walls',
-    caption: 'Installation view of THEgallery’s booth.',
+    caption: 'Installation view, SPIRIT WORLD, 2026, Paris, photo: Yuranja.',
   },
   backLink: { to: '/journal', label: '← Back to Journal' },
   blocks: spiritWorldBlocks,

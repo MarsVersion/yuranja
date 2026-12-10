@@ -113,3 +113,62 @@
     height: 450px !important;
   }
 }
+
+/*
+  Clickable text is never underlined.
+  Hover increases that text’s font size by 10%.
+*/
+a,
+button {
+  text-decoration: none !important;
+}
+
+a:not(:has(img)):hover,
+a:not(:has(img)):focus-visible,
+button:hover,
+button:focus-visible {
+  font-size: 1.1em;
+}
+
+.site-header a:hover,
+.site-header a:focus-visible,
+.site-header button:hover,
+.site-header button:focus-visible,
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  font-size: calc(0.7rem * 1.1);
+}
+
+.site-header > nav > a:hover,
+.site-header > nav > a:focus-visible {
+  font-size: calc(1.5rem * 1.1);
+}
+
+@media (min-width: 768px) {
+  .site-header > nav > a:hover,
+  .site-header > nav > a:focus-visible {
+    font-size: calc(1.875rem * 1.1);
+  }
+}
+
+.page-atmosphere a:has(img):hover h2,
+.page-atmosphere a:has(img):focus-visible h2 {
+  font-size: calc(1.875rem * 1.1);
+}
+
+a:has(img):hover h3,
+a:has(img):focus-visible h3 {
+  font-size: calc(1.5rem * 1.1);
+}
+
+@media (min-width: 768px) {
+  .page-atmosphere a:has(img):hover h2,
+  .page-atmosphere a:has(img):focus-visible h2 {
+    font-size: calc(2.25rem * 1.1);
+  }
+
+  a:has(img):hover h3,
+  a:has(img):focus-visible h3 {
+    font-size: calc(1.875rem * 1.1);
+  }
+}

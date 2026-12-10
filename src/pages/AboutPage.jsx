@@ -2,8 +2,7 @@ import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { getEditorialByPath } from '../data/editorial/documents.js'
 
-const externalLinkClass =
-  'page-link underline underline-offset-4 transition-opacity hover:opacity-75'
+const externalLinkClass = 'page-link transition-opacity hover:opacity-75'
 
 export function AboutPage() {
   const location = useLocation()

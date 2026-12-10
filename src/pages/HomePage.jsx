@@ -13,10 +13,10 @@ import { WHOSE_HOME_IS_IT_ARTICLE_PATH } from './WhoseHomeIsItArticle'
 import { BangkokSpecialPage } from './BangkokSpecialPage'
 import { aesfYuranja, cattelanExhibition } from '../assets/images.js'
 import { SPIRIT_WORLD_BOOTH_IMAGE } from '../data/editorial/spiritWorldThegallery.js'
-import { ISHIDA_FLY_IMAGE } from '../data/editorial/whenSundayMuseumLeavesTheScreen.js'
 import soyoungYoonImg from '../assets/Soyoung Yoon.png'
 import '../styles/home-editorial.css'
 
+const SUNDAY_MUSEUM_BANNER_IMAGE = `${import.meta.env.BASE_URL}images/journal/${encodeURI('Nakanoshima Museum of Art.png')}`
 const JOURNAL_FEATURE_IMAGE = `${import.meta.env.BASE_URL}images/journal/honey.png`
 const HELLO_90_LANDING_IMAGE = `${import.meta.env.BASE_URL}images/journal/02-Hello90 90 deg.jpg`
 const GUPTA_LANDING_IMAGE = `${import.meta.env.BASE_URL}images/journal/shilpa-gupta-dont-see-dont-hear-dont-speak.jpg`
@@ -35,7 +35,7 @@ const citiesCollage = [
 
 const cityBySlug = Object.fromEntries(citiesOfTheMonth.map((city) => [city.slug, city]))
 
-function StoryLink({ to, kicker, title, support, dek, image, alt, width, height }) {
+function StoryLink({ to, kicker, title, support, dek, caption, image, alt, width, height }) {
   return (
     <Link to={to} className="home-split">
       <div className="home-split__copy">
@@ -43,6 +43,7 @@ function StoryLink({ to, kicker, title, support, dek, image, alt, width, height 
         <h2 className="home-split__title">{title}</h2>
         {support ? <p className="home-story__support">{support}</p> : null}
         {dek ? <p className="home-story__dek">{dek}</p> : null}
+        {caption ? <p className="home-story__caption">{caption}</p> : null}
       </div>
       <figure className="home-split__figure">
         <img src={image} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
@@ -60,10 +61,10 @@ export function HomePage() {
         <Link to={WHEN_SUNDAY_MUSEUM_LEAVES_THE_SCREEN_ARTICLE_PATH} className="home-lead">
           <figure className="home-lead__figure">
             <img
-              src={ISHIDA_FLY_IMAGE}
-              alt="Tetsuya Ishida, A Man Who Has Lost the Ability to Fly: a man in a brown suit fused into a propeller plane, arms outstretched, held up by metal supports against a grey sky"
-              width={2506}
-              height={1774}
+              src={SUNDAY_MUSEUM_BANNER_IMAGE}
+              alt="Yellow exhibition wall for the NHK Sunday Museum 50th Anniversary Exhibition at the Nakanoshima Museum of Art, with a large black 50"
+              width={3280}
+              height={2046}
               decoding="async"
             />
           </figure>
@@ -78,6 +79,9 @@ export function HomePage() {
               At first, the plane looks as if it’s banking across a grey sky. Then you notice the
               metal supports beneath it.
             </p>
+            <p className="home-story__caption">
+              NHK Sunday Museum 50th Anniversary Exhibition, Nakanoshima Museum of Art, Photo: Yuranja.
+            </p>
           </div>
         </Link>
 
@@ -87,6 +91,7 @@ export function HomePage() {
               title="SPIRIT WORLD: THEgallery at Asia NOW Paris"
               support="October 19–24, 2026 · Monnaie de Paris"
               dek="Four Buddha figures on a wartime ammunition box. Gas masks incorporated into sculptures resembling hobby horses."
+              caption="Installation view, SPIRIT WORLD, 2026, Paris, photo: Yuranja."
               image={SPIRIT_WORLD_BOOTH_IMAGE}
               alt="THEgallery booth with a large blue-and-red painting, two tall gas-mask sculptures on poles, a dark crate topped with small white figures, and works on the white walls"
               width={1928}
@@ -98,6 +103,7 @@ export function HomePage() {
               title="Taking Time to Listen"
               support="Shilpa Gupta’s “What Still Holds” at Hamburger Bahnhof, Berlin"
               dek="In a dark room, microphones hang from the ceiling at different heights. Songs drift between them."
+              caption="Shilpa Gupta, Untitled (Don’t See, Don’t Hear, Don’t Speak), Berlin, photo: Yuranja."
               image={GUPTA_LANDING_IMAGE}
               alt="Shilpa Gupta, Untitled (Don’t See, Don’t Hear, Don’t Speak): a pale stone bust on a column, its hands covering its eyes and mouth, Hamburger Bahnhof"
               width={1398}
@@ -109,6 +115,7 @@ export function HomePage() {
                 title="The Measure of an Error"
                 support="Inhwan Oh vs. Seo Young Chang: Human Error"
                 dek="If human beings are already prone to error, what else could “human error” mean?"
+                caption="Seo Young Chang, Pollux’s Mirror, Seoul, photo: Yuranja."
                 image={MEASURE_OF_AN_ERROR_LANDING_IMAGE}
                 alt="Seo Young Chang, Pollux’s Mirror, at Buk-Seoul Museum of Art"
                 width={4032}
@@ -131,6 +138,7 @@ export function HomePage() {
                 title="Whose Home Is It?"
                 support="Frieze Seoul 2026"
                 dek="Photography was scarce, painting was everywhere — and some of the most memorable works questioned the fair itself."
+                caption="Wonwoo Lee, HONEY I’M HOME, 2026, Seoul, photo: Yuranja."
                 image={JOURNAL_FEATURE_IMAGE}
                 alt="Wonwoo Lee, HONEY I’M HOME (2026), at Frieze Seoul"
                 width={728}
@@ -141,6 +149,7 @@ export function HomePage() {
                 kicker="Exhibitions"
                 title="Maurizio Cattelan Receives the Preis der Nationalgalerie 2026"
                 support="Italian artist Maurizio Cattelan has been awarded the Preis der Nationalgalerie 2026 and will present his first major solo exhibition in Germany at the Neue Nationalgalerie during Berlin Art Week in September 2026."
+                caption="Maurizio Cattelan, Neue Nationalgalerie, 2025, Berlin, photo: Peter Rigaud."
                 image={WHY_GO_IMAGE}
                 alt="Maurizio Cattelan at Neue Nationalgalerie"
                 width={2668}
@@ -161,6 +170,7 @@ export function HomePage() {
                 kicker="Journal"
                 title="Auditorium Santa Margherita — Emanuele Severino"
                 support={"AES+F:\nDigital Safari —\nFables of the Jungle"}
+                caption="AES+F, Digital Safari: Fables of the Jungle, 2025, Venice, photo: Yuranja."
                 image={aesfYuranja}
                 alt=""
                 width={742}

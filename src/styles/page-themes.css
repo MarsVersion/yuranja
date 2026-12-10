@@ -248,9 +248,8 @@
 
 .page-atmosphere a.page-link {
   color: var(--page-accent);
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-  transition: opacity 0.2s ease;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
 .page-atmosphere a.page-link:hover {

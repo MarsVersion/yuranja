@@ -19,7 +19,7 @@ export function ContactPage() {
 
       <a
         href={`mailto:${CONTACT_EMAIL}`}
-        className="mt-4 block font-serif text-2xl leading-tight text-accent-green no-underline transition-opacity hover:opacity-75 md:text-[1.75rem]"
+        className="mt-4 block font-serif text-2xl leading-tight text-accent-green transition-opacity hover:opacity-75 md:text-[1.75rem]"
       >
         {CONTACT_EMAIL}
       </a>

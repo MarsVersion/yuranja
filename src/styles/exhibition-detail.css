@@ -137,8 +137,8 @@
 
 .exhibition-detail__link {
   color: var(--exhibition-detail-accent);
-  text-underline-offset: 0.25em;
-  transition: opacity 0.25s ease;
+  text-decoration: none;
+  transition: opacity 0.25s ease, transform 0.2s ease;
 }
 
 .exhibition-detail__link:hover {
@@ -150,13 +150,12 @@
   margin-top: 4.5rem;
   color: var(--exhibition-detail-accent);
   letter-spacing: 0.2em;
-  text-underline-offset: 0.3em;
-  transition: opacity 0.25s ease;
+  text-decoration: none;
+  transition: opacity 0.25s ease, transform 0.2s ease;
 }
 
 .exhibition-detail__back:hover {
   opacity: 0.68;
-  text-decoration: underline;
 }
 
 .exhibition-detail--empty .exhibition-detail__prose {

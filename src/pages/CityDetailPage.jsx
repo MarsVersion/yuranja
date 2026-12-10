@@ -197,7 +197,7 @@ export function CityDetailPage() {
                     href={city.imageCreditUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="underline underline-offset-2 hover:text-ink"
+                    className="hover:text-ink"
                   >
                     {city.imageCreditPhoto}
                   </a>

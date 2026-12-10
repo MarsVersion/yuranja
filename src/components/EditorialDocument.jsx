@@ -21,7 +21,7 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
         <p className="mb-10 font-serif text-xl leading-snug md:text-2xl">
           <Link
             to={doc.seriesLink.to}
-            className="page-link underline underline-offset-4 transition-opacity hover:opacity-75"
+            className="page-link transition-opacity hover:opacity-75"
           >
             {doc.seriesLink.label}
           </Link>
@@ -72,7 +72,7 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
         <p className="page-label-accent font-sans text-caption font-semibold uppercase tracking-[0.2em]">
           <Link
             to={doc.backLink.to}
-            className="page-link no-underline underline-offset-4 transition-opacity hover:underline hover:opacity-75"
+            className="page-link transition-opacity hover:opacity-75"
           >
             {doc.backLink.label}
           </Link>
@@ -117,7 +117,7 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
         <p className="mt-16 max-w-[730px] border-t border-line pt-10 font-serif text-2xl leading-snug md:text-3xl">
           <Link
             to={doc.nextLink.to}
-            className="page-link no-underline underline-offset-4 transition-opacity hover:underline hover:opacity-75"
+            className="page-link transition-opacity hover:opacity-75"
           >
             {doc.nextLink.label}
           </Link>
@@ -131,7 +131,7 @@ export function EditorialDocument({ document: doc, imageSrc, imageClassName = 'w
             <p key={item.href} className="mt-6 font-sans text-base md:text-lg">
               <Link
                 to={item.href}
-                className="page-link underline underline-offset-4 transition-opacity hover:opacity-75"
+                className="page-link transition-opacity hover:opacity-75"
               >
                 {item.label}
               </Link>
@@ -161,14 +161,14 @@ function InlineParts({ parts }) {
         <a
           key={i}
           href={part.href}
-          className="page-link underline underline-offset-4"
+          className="page-link"
           target="_blank"
           rel="noreferrer"
         >
           {part.link}
         </a>
       ) : (
-        <Link key={i} to={part.href} className="page-link underline underline-offset-4">
+        <Link key={i} to={part.href} className="page-link">
           {part.link}
         </Link>
       )
@@ -194,7 +194,7 @@ function BlockKey({ block, compactImages = false }) {
       <p className="!mt-8">
         <a
           href={block.href}
-          className="page-link underline underline-offset-4 transition-opacity hover:opacity-75"
+          className="page-link transition-opacity hover:opacity-75"
           target="_blank"
           rel="noreferrer"
         >
@@ -208,7 +208,7 @@ function BlockKey({ block, compactImages = false }) {
       <p className="!mt-8">
         <Link
           to={block.to}
-          className="page-link underline underline-offset-4 transition-opacity hover:opacity-75"
+          className="page-link transition-opacity hover:opacity-75"
         >
           {block.label}
         </Link>

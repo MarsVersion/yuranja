@@ -69,7 +69,7 @@ export function InstitutionPage() {
               <p className="mt-2 whitespace-pre-line font-sans text-sm leading-relaxed">{i.address}</p>
               <a
                 href={i.website}
-                className="mt-4 inline-block font-sans text-caption font-semibold uppercase tracking-[0.2em] text-accent-green underline-offset-4 hover:underline"
+                className="mt-4 inline-block font-sans text-caption font-semibold uppercase tracking-[0.2em] text-accent-green"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -175,7 +175,7 @@ export function InstitutionPage() {
               </p>
               <Link
                 to="/cities"
-                className="mt-6 inline-block font-sans text-caption font-semibold uppercase tracking-[0.25em] underline underline-offset-4"
+                className="mt-6 inline-block font-sans text-caption font-semibold uppercase tracking-[0.25em]"
               >
                 City guides
               </Link>
@@ -198,7 +198,7 @@ export function InstitutionPage() {
               </p>
               <Link
                 to="/cities"
-                className="mt-6 inline-block font-sans text-caption font-semibold uppercase tracking-[0.25em] underline underline-offset-4"
+                className="mt-6 inline-block font-sans text-caption font-semibold uppercase tracking-[0.25em]"
               >
                 Browse city
               </Link>

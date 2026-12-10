@@ -79,18 +79,27 @@ export function BangkokSpecialPage({ variant = 'page' }) {
         </div>
       </header>
 
-      <div className="bangkok-special__frames">
-        {BANGKOK_SPECIAL_FRAMES.map((frame) => (
-          <figure key={frame.src} className="bangkok-special__frame">
-            <img
-              src={frame.src}
-              alt={frame.alt}
-              width={frame.width}
-              height={frame.height}
-            />
-          </figure>
-        ))}
-      </div>
+      <figure className="bangkok-special__strip">
+        <div className="bangkok-special__frames">
+          {BANGKOK_SPECIAL_FRAMES.map((frame) => (
+            <div key={frame.src} className="bangkok-special__frame">
+              <img
+                src={frame.src}
+                alt={frame.alt}
+                width={frame.width}
+                height={frame.height}
+              />
+            </div>
+          ))}
+        </div>
+        <figcaption className="bangkok-special__credit">
+          <span>Bill Viola, Incarnation, 2008, BACC</span>
+          <span>Sylvie Selig, Little Red Riding Hood, 2018, BACC</span>
+          <span>Dib Bangkok</span>
+          <span>Jinjoon Lee, Mnemosyne Series, 2026, Gallery VER</span>
+          <span>Photo: Yuranja.</span>
+        </figcaption>
+      </figure>
 
       <section className="bangkok-special__inside" aria-labelledby="bangkok-inside-heading">
         <div className="bangkok-special__inside-grid">

@@ -3,8 +3,7 @@ import { EditorialBoardMemberCard } from '../components/EditorialBoardMemberCard
 import { getEditorialByPath } from '../data/editorial/documents.js'
 import { jungMeChai, thomasEller } from '../assets/people/images.js'
 
-const linkClass =
-  'page-link underline underline-offset-4 transition-opacity hover:opacity-75'
+const linkClass = 'page-link transition-opacity hover:opacity-75'
 
 const memberImages = {
   'Jung Me Chai': jungMeChai,
@@ -22,7 +21,7 @@ export function EditorialBoardPage() {
   return (
     <article className="page-atmosphere mx-auto max-w-[1440px] px-6 py-16 pb-32 md:px-20 md:py-24 md:pb-40">
       <p className="page-label-accent font-sans text-caption font-semibold uppercase tracking-[0.2em]">
-        <Link to="/about" className={`${linkClass} no-underline hover:underline`}>
+        <Link to="/about" className={linkClass}>
           About
         </Link>
       </p>

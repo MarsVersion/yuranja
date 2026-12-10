@@ -76,8 +76,7 @@ const takingTimeToListenBlocks = [
     alt: 'Shilpa Gupta, Untitled (Don’t See, Don’t Hear, Don’t Speak): a pale stone bust on a column, its hands covering its eyes and mouth, Hamburger Bahnhof',
     fullWidth: true,
     caption:
-      'Shilpa Gupta, “Untitled (Don’t See, Don’t Hear, Don’t Speak)”, Hamburger Bahnhof – Nationalgalerie der Gegenwart.',
-    credit: 'Photo: Yuranja.',
+      'Shilpa Gupta, “Untitled (Don’t See, Don’t Hear, Don’t Speak)”, Berlin, photo: Yuranja.',
   },
   { type: 'h2', text: 'Drawing a Country, Making a Record' },
   {
@@ -118,8 +117,7 @@ const takingTimeToListenBlocks = [
     alt: 'Shilpa Gupta, StillTheyKnowNotWhatIDream; Untitled: two suspended flap boards reading “I LOVE YOU” and “I LOVE YOU TOO” in a gallery at Hamburger Bahnhof',
     fullWidth: true,
     caption:
-      'Shilpa Gupta, “StillTheyKnowNotWhatIDream; Untitled”, Hamburger Bahnhof – Nationalgalerie der Gegenwart.',
-    credit: 'Photo: Yuranja.',
+      'Shilpa Gupta, “StillTheyKnowNotWhatIDream; Untitled”, Berlin, photo: Yuranja.',
   },
   { type: 'h2', text: 'What Stays with Us' },
   {
@@ -174,7 +172,7 @@ export const takingTimeToListenDocument = {
     src: GUPTA_TRUTH_IMAGE,
     alt: 'Shilpa Gupta, Truth: five monumental white letters, some reversed, standing in a skylit gallery at Hamburger Bahnhof',
     caption:
-      'Shilpa Gupta, “Truth”, Hamburger Bahnhof – Nationalgalerie der Gegenwart. Photo: Yuranja.',
+      'Shilpa Gupta, “Truth”, Berlin, photo: Yuranja.',
   },
   exhibition: {
     category: 'Review',
